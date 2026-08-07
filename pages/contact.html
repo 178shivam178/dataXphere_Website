@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact dataXphere — Get in touch with our team for project inquiries, partnerships, or a free consultation. Bangalore, India.">
+  <title>Contact Us — dataXphere</title>
+  <link rel="icon" href="../assets/images/image.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    .contact-layout { display: grid; grid-template-columns: 1fr 1.5fr; gap: 48px; }
+    .contact-sidebar { display: flex; flex-direction: column; gap: 20px; }
+    .contact-form-box { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-xl); padding: 48px; }
+    .info-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 24px; transition: var(--transition); }
+    .info-card:hover { border-color: rgba(79,70,229,0.3); }
+    .info-card h4 { font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-muted); margin-bottom: 16px; }
+    .info-row { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+    .info-row:last-child { margin-bottom: 0; }
+    .info-icon { width: 36px; height: 36px; border-radius: var(--radius); background: rgba(79,70,229,0.12); color: var(--primary-light); display: flex; align-items: center; justify-content: center; font-size: 0.85rem; flex-shrink: 0; }
+    .info-row .ir-text strong { font-size: 0.82rem; display: block; margin-bottom: 1px; }
+    .info-row .ir-text a, .info-row .ir-text span { font-size: 0.8rem; color: var(--text-muted); }
+    .info-row .ir-text a:hover { color: var(--primary-light); }
+    .hours-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .hour-item { background: var(--bg-2); border-radius: var(--radius-sm); padding: 8px 12px; }
+    .hour-item .day { font-size: 0.72rem; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.08em; }
+    .hour-item .time { font-size: 0.82rem; font-weight: 600; color: var(--text); }
+    .map-placeholder { height: 220px; background: var(--bg-2); border-radius: var(--radius-lg); border: 1px solid var(--border); overflow: hidden; }
+    .map-placeholder iframe { width: 100%; height: 100%; border: 0; filter: grayscale(1) opacity(0.6); }
+    @media (max-width: 900px) {
+      .contact-layout { grid-template-columns: 1fr; }
+      .contact-form-box { padding: 28px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="page-loader" id="pageLoader"><span class="loader-logo">dataXphere</span></div>
+
+<nav class="nav" id="mainNav">
+  <div class="nav-container">
+    <a href="../index.html" class="nav-logo">data<span class="text-gradient">X</span>phere</a>
+    <div class="nav-menu" id="navMenu">
+      <a href="../index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="services.html" class="nav-link">Services</a>
+      <a href="technologies.html" class="nav-link">Technologies</a>
+      <a href="portfolio.html" class="nav-link">Portfolio</a>
+      <a href="process.html" class="nav-link">Process</a>
+      <a href="blog.html" class="nav-link">Blog</a>
+      <a href="careers.html" class="nav-link">Careers</a>
+      <a href="contact.html" class="nav-link nav-cta">Contact Us</a>
+    </div>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" title="Toggle theme"><i class="fas fa-moon" id="themeIcon"></i></button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<!-- Page Hero -->
+<section class="page-hero">
+  <div class="page-hero-content container">
+    <div class="section-label" data-reveal><i class="fas fa-envelope"></i> Get in Touch</div>
+    <h1 data-reveal data-delay="100">Let's Build Something <span class="text-gradient">Extraordinary</span></h1>
+    <p data-reveal data-delay="200">Have a project in mind? We'd love to hear about it. Book a free consultation and let's explore what's possible.</p>
+    <div class="breadcrumb-nav" data-reveal data-delay="300">
+      <a href="../index.html">Home</a><span class="sep">/</span><span>Contact</span>
+    </div>
+  </div>
+</section>
+
+<!-- Team Contact Cards -->
+<section class="section">
+  <div class="container">
+    <div class="section-header center" data-reveal>
+      <div class="section-label"><i class="fas fa-user-circle"></i> Direct Contacts</div>
+      <h2 class="section-title">Speak Directly with <span class="text-gradient">Our Team</span></h2>
+      <p class="section-subtitle">Skip the middlemen. Reach the people who will actually work on your project.</p>
+    </div>
+    <div class="grid grid-4 gap-20">
+      <div class="contact-card" data-reveal data-delay="100">
+        <div class="cc-icon"><i class="fas fa-user-tie"></i></div>
+        <h4>Shivam Singh</h4>
+        <div class="cc-role">Founder & CEO</div>
+        <a href="tel:+917007320632"><i class="fas fa-phone" style="color:var(--primary-light);margin-right:6px;"></i>+91 7007320632</a>
+        <a href="mailto:shivam@dataxphere.in"><i class="fas fa-envelope" style="color:var(--primary-light);margin-right:6px;"></i>shivam@dataxphere.in</a>
+        <a href="https://linkedin.com"><i class="fab fa-linkedin-in" style="color:var(--primary-light);margin-right:6px;"></i>LinkedIn</a>
+      </div>
+      <div class="contact-card" data-reveal data-delay="200">
+        <div class="cc-icon" style="background:linear-gradient(135deg,#7C3AED,#4F46E5);"><i class="fas fa-user-cog"></i></div>
+        <h4>Ankit Yadav</h4>
+        <div class="cc-role">Chief Technology Officer</div>
+        <a href="tel:+919219288691"><i class="fas fa-phone" style="color:var(--primary-light);margin-right:6px;"></i>+91 9219288691</a>
+        <a href="mailto:ankit@dataxphere.in"><i class="fas fa-envelope" style="color:var(--primary-light);margin-right:6px;"></i>ankit@dataxphere.in</a>
+        <a href="https://linkedin.com"><i class="fab fa-linkedin-in" style="color:var(--primary-light);margin-right:6px;"></i>LinkedIn</a>
+      </div>
+      <div class="contact-card" data-reveal data-delay="300">
+        <div class="cc-icon" style="background:linear-gradient(135deg,#0891B2,#4F46E5);"><i class="fas fa-code"></i></div>
+        <h4>Ahmad Zakwan</h4>
+        <div class="cc-role">Senior Full Stack Developer</div>
+        <a href="mailto:ahamad@dataxphere.in"><i class="fas fa-envelope" style="color:var(--primary-light);margin-right:6px;"></i>ahamad@dataxphere.in</a>
+        <a href="https://linkedin.com"><i class="fab fa-linkedin-in" style="color:var(--primary-light);margin-right:6px;"></i>LinkedIn</a>
+        <a href="https://github.com"><i class="fab fa-github" style="color:var(--primary-light);margin-right:6px;"></i>GitHub</a>
+      </div>
+      <div class="contact-card" data-reveal data-delay="400">
+        <div class="cc-icon" style="background:linear-gradient(135deg,#059669,#0891B2);"><i class="fas fa-database"></i></div>
+        <h4>Shubham Vishwakarma</h4>
+        <div class="cc-role">Database & Frontend Developer</div>
+        <a href="mailto:shubham@dataxphere.in"><i class="fas fa-envelope" style="color:var(--primary-light);margin-right:6px;"></i>shubham@dataxphere.in</a>
+        <a href="https://linkedin.com"><i class="fab fa-linkedin-in" style="color:var(--primary-light);margin-right:6px;"></i>LinkedIn</a>
+        <a href="https://github.com"><i class="fab fa-github" style="color:var(--primary-light);margin-right:6px;"></i>GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Main Contact Section -->
+<section class="section bg-alt">
+  <div class="container">
+    <div class="contact-layout">
+
+      <!-- Sidebar -->
+      <div class="contact-sidebar" data-reveal="left">
+
+        <div class="info-card">
+          <h4>Office Information</h4>
+          <div class="info-row">
+            <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="ir-text">
+              <strong>HSR Layout, Bangalore</strong>
+              <span>Karnataka — 560102, India</span>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon"><i class="fas fa-phone"></i></div>
+            <div class="ir-text">
+              <strong>Phone</strong>
+              <a href="tel:+917007320632">+91 7007320632</a>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon"><i class="fas fa-envelope"></i></div>
+            <div class="ir-text">
+              <strong>Email</strong>
+              <a href="mailto:hello@dataxphere.in">hello@dataxphere.in</a>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon"><i class="fab fa-linkedin-in"></i></div>
+            <div class="ir-text">
+              <strong>LinkedIn</strong>
+              <a href="https://linkedin.com">linkedin.com/company/dataxphere</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <h4>Business Hours</h4>
+          <div class="hours-grid">
+            <div class="hour-item"><div class="day">Monday</div><div class="time">9:00 – 18:00</div></div>
+            <div class="hour-item"><div class="day">Tuesday</div><div class="time">9:00 – 18:00</div></div>
+            <div class="hour-item"><div class="day">Wednesday</div><div class="time">9:00 – 18:00</div></div>
+            <div class="hour-item"><div class="day">Thursday</div><div class="time">9:00 – 18:00</div></div>
+            <div class="hour-item"><div class="day">Friday</div><div class="time">9:00 – 18:00</div></div>
+            <div class="hour-item"><div class="day">Saturday</div><div class="time">10:00 – 14:00</div></div>
+            <div class="hour-item"><div class="day">Sunday</div><div class="time">Closed</div></div>
+          </div>
+          <p style="font-size:0.78rem;color:var(--text-muted);margin-top:14px;"><i class="fas fa-info-circle" style="color:var(--accent);margin-right:5px;"></i> All times are IST (UTC+5:30). For urgent matters, email anytime.</p>
+        </div>
+
+        <div class="map-placeholder">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d248849.89296729!2d77.46612765!3d12.95428!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1670c9b44e6d%3A0xf8dfc3e8517e4fe0!2sBengaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1704686000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="dataXphere office location"></iframe>
+        </div>
+
+      </div>
+
+      <!-- Contact Form -->
+      <div data-reveal="right">
+        <div class="contact-form-box">
+          <h2 style="font-size:1.6rem;margin-bottom:8px;">Send Us a Message</h2>
+          <p style="color:var(--text-muted);font-size:0.875rem;margin-bottom:32px;">Tell us about your project and we'll get back to you within 24 hours with a free initial assessment.</p>
+
+          <form action="../backend/contactme.php" method="POST" data-ajax>
+            <div class="grid grid-2 gap-16">
+              <div class="form-group">
+                <label class="form-label">Your Name *</label>
+                <input type="text" name="name" class="form-control" placeholder="Rahul Sharma" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Company Name</label>
+                <input type="text" name="company" class="form-control" placeholder="Your Company Ltd.">
+              </div>
+            </div>
+            <div class="grid grid-2 gap-16">
+              <div class="form-group">
+                <label class="form-label">Email Address *</label>
+                <input type="email" name="email" class="form-control" placeholder="rahul@company.com" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Phone Number</label>
+                <input type="tel" name="phone" class="form-control" placeholder="+91 9876543210">
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Service You're Interested In</label>
+              <select name="service" class="form-control">
+                <option value="">Select a service (optional)</option>
+                <option>Custom Software Development</option>
+                <option>Web Development</option>
+                <option>Mobile App Development</option>
+                <option>AI & Machine Learning</option>
+                <option>Generative AI Solutions</option>
+                <option>AI Chatbot Development</option>
+                <option>Cloud Solutions</option>
+                <option>SaaS Development</option>
+                <option>Data Engineering & BI</option>
+                <option>UI/UX Design</option>
+                <option>DevOps & Automation</option>
+                <option>IT Consulting</option>
+                <option>Staff Augmentation</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Estimated Budget</label>
+              <select name="budget" class="form-control">
+                <option value="">Prefer not to say</option>
+                <option>Under $5,000</option>
+                <option>$5,000 – $15,000</option>
+                <option>$15,000 – $50,000</option>
+                <option>$50,000 – $100,000</option>
+                <option>$100,000+</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Tell Us About Your Project *</label>
+              <textarea name="message" class="form-control" rows="6" placeholder="Describe your project, key goals, timeline, and any technical requirements or constraints..." required></textarea>
+            </div>
+            <div class="form-group" style="display:flex;align-items:flex-start;gap:10px;">
+              <input type="checkbox" id="consent" name="consent" style="width:16px;height:16px;flex-shrink:0;margin-top:2px;accent-color:var(--primary);" required>
+              <label for="consent" style="font-size:0.82rem;color:var(--text-muted);">I agree to the <a href="#" style="color:var(--primary-light);">Privacy Policy</a> and consent to being contacted about my enquiry.</label>
+            </div>
+            <button type="submit" name="submit" class="btn btn-primary btn-lg" style="width:100%;justify-content:center;">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+            <p style="font-size:0.75rem;color:var(--text-muted);text-align:center;margin-top:16px;"><i class="fas fa-lock" style="margin-right:4px;"></i>Your information is secure and will never be shared with third parties.</p>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section">
+  <div class="container" style="max-width:800px;">
+    <div class="section-header center" data-reveal>
+      <div class="section-label"><i class="fas fa-question-circle"></i> FAQ</div>
+      <h2 class="section-title">Frequently Asked <span class="text-gradient">Questions</span></h2>
+    </div>
+    <div data-reveal>
+      <div class="faq-item">
+        <div class="faq-question"><h4>How quickly can you start on my project?</h4><div class="faq-icon"><i class="fas fa-chevron-down"></i></div></div>
+        <div class="faq-answer"><p>Typically within 1–2 weeks of signing the contract. If you need to start immediately, we can often accommodate a faster start with our staff augmentation model. Book a strategy call and we'll assess what's possible.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question"><h4>How much does a typical project cost?</h4><div class="faq-icon"><i class="fas fa-chevron-down"></i></div></div>
+        <div class="faq-answer"><p>Project costs vary widely based on complexity, team size, and timeline. A simple web application typically starts at $8,000–$15,000. A complex SaaS platform with AI features might range from $50,000–$200,000+. We offer detailed, transparent quotes after a free discovery call — no ballpark guesses.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question"><h4>Do you work with international clients?</h4><div class="faq-icon"><i class="fas fa-chevron-down"></i></div></div>
+        <div class="faq-answer"><p>Absolutely. Around 40% of our clients are based outside India — primarily in the US, UK, UAE, Singapore, and Australia. We operate on overlapping time zones and use async-first communication tools to ensure smooth collaboration regardless of location.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question"><h4>Who owns the code and IP?</h4><div class="faq-icon"><i class="fas fa-chevron-down"></i></div></div>
+        <div class="faq-answer"><p>You own 100% of all code, designs, and intellectual property upon final payment. We transfer all assets including repositories, design files, documentation, and deployment credentials. We retain no rights to the work we create for you.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question"><h4>What happens after the project is launched?</h4><div class="faq-icon"><i class="fas fa-chevron-down"></i></div></div>
+        <div class="faq-answer"><p>We offer tiered maintenance and support packages. All engagements include a 30-day warranty period where we fix any bugs at no charge. After that, you can choose from our monthly support plans (starting at $500/month) or engage us on a time-and-materials basis for future development.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question"><h4>Can I see examples of your previous work?</h4><div class="faq-icon"><i class="fas fa-chevron-down"></i></div></div>
+        <div class="faq-answer"><p>Yes! Our <a href="portfolio.html" style="color:var(--primary-light);">portfolio page</a> has detailed case studies with challenges, solutions, and results. For NDA-protected work, we can share non-public case studies during a consultation call.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Final CTA -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-box" data-reveal="scale">
+      <h2>Your Next Great Product Starts with a Conversation</h2>
+      <p>Book a free 60-minute strategy call. No hard sell, no obligation — just genuine insight into your project.</p>
+      <div class="cta-btns">
+        <a href="tel:+917007320632" class="btn-white"><i class="fas fa-phone"></i> Call Us Now</a>
+        <a href="mailto:hello@dataxphere.in" class="btn-outline-white"><i class="fas fa-envelope"></i> Email Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="../index.html" class="footer-logo">data<span class="text-gradient">X</span>phere</a>
+        <p>Building the future of digital transformation with AI-powered solutions and enterprise technology.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="footer-links-col">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="process.html">Our Process</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="services.html">Custom Software</a></li>
+          <li><a href="services.html">Web Development</a></li>
+          <li><a href="services.html">Mobile Apps</a></li>
+          <li><a href="services.html">AI & ML</a></li>
+          <li><a href="services.html">Cloud Solutions</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="technologies.html">Technologies</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+      <div class="footer-newsletter">
+        <h5>Stay Updated</h5>
+        <p>Get the latest insights on AI and software engineering.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter your email">
+          <button type="submit">Subscribe</button>
+        </form>
+        <div class="footer-contact-info">
+          <p><i class="fas fa-envelope"></i> hello@dataxphere.in</p>
+          <p><i class="fas fa-phone"></i> +91 7007320632</p>
+          <p><i class="fas fa-map-marker-alt"></i> Bangalore, India</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 dataXphere. All Rights Reserved.</p>
+      <p>Built with passion for innovation.</p>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Careers at dataXphere — Join our world-class engineering team. View open positions, benefits, and our hiring process.">
+  <title>Careers — dataXphere</title>
+  <link rel="icon" href="../assets/images/image.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    .benefit-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 28px;
+      text-align: center; transition: var(--transition);
+    }
+    .benefit-card:hover { border-color: rgba(79,70,229,0.35); transform: translateY(-4px); box-shadow: var(--shadow-glow), var(--shadow-md); }
+    .benefit-icon { font-size: 2.2rem; margin-bottom: 16px; display: block; }
+    .benefit-card h4 { font-size: 0.95rem; margin-bottom: 8px; }
+    .benefit-card p { font-size: 0.82rem; color: var(--text-muted); line-height: 1.7; }
+    .hiring-step {
+      display: flex; align-items: flex-start; gap: 20px;
+      padding: 24px; border-radius: var(--radius-lg);
+      background: var(--bg-card); border: 1px solid var(--border);
+      transition: var(--transition); margin-bottom: 12px;
+    }
+    .hiring-step:hover { border-color: rgba(79,70,229,0.3); }
+    .hs-num {
+      width: 44px; height: 44px; border-radius: 50%; flex-shrink: 0;
+      background: var(--gradient-primary); display: flex; align-items: center;
+      justify-content: center; color: #fff; font-weight: 800; font-size: 0.9rem;
+    }
+    .hs-content h4 { font-size: 0.95rem; margin-bottom: 6px; }
+    .hs-content p { font-size: 0.82rem; color: var(--text-muted); }
+    .apply-form {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-xl); padding: 48px;
+    }
+    @media (max-width: 768px) { .apply-form { padding: 28px 20px; } }
+  </style>
+</head>
+<body>
+
+<div class="page-loader" id="pageLoader"><span class="loader-logo">dataXphere</span></div>
+
+<nav class="nav" id="mainNav">
+  <div class="nav-container">
+    <a href="../index.html" class="nav-logo">data<span class="text-gradient">X</span>phere</a>
+    <div class="nav-menu" id="navMenu">
+      <a href="../index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="services.html" class="nav-link">Services</a>
+      <a href="technologies.html" class="nav-link">Technologies</a>
+      <a href="portfolio.html" class="nav-link">Portfolio</a>
+      <a href="process.html" class="nav-link">Process</a>
+      <a href="blog.html" class="nav-link">Blog</a>
+      <a href="careers.html" class="nav-link">Careers</a>
+      <a href="contact.html" class="nav-link nav-cta">Contact Us</a>
+    </div>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" title="Toggle theme"><i class="fas fa-moon" id="themeIcon"></i></button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<!-- Page Hero -->
+<section class="page-hero">
+  <div class="page-hero-content container">
+    <div class="section-label" data-reveal><i class="fas fa-users"></i> Join Our Team</div>
+    <h1 data-reveal data-delay="100">Build the Future <span class="text-gradient">With Us</span></h1>
+    <p data-reveal data-delay="200">We're looking for exceptional engineers, designers, and thinkers who want to work on meaningful products and grow with a world-class team.</p>
+    <div class="flex flex-center gap-16 mt-24" data-reveal data-delay="300">
+      <a href="#openings" class="btn btn-primary btn-lg"><i class="fas fa-search"></i> View Open Roles</a>
+      <a href="#apply" class="btn btn-outline btn-lg">Apply Now</a>
+    </div>
+    <div class="breadcrumb-nav" data-reveal data-delay="400">
+      <a href="../index.html">Home</a><span class="sep">/</span><span>Careers</span>
+    </div>
+  </div>
+</section>
+
+<!-- Why Join Us -->
+<section class="section">
+  <div class="container">
+    <div class="grid grid-2 gap-40" style="align-items:center;">
+      <div data-reveal="left">
+        <div class="section-label"><i class="fas fa-star"></i> Why dataXphere</div>
+        <h2 class="section-title">Where <span class="text-gradient">Exceptional Engineers</span> Come to Thrive</h2>
+        <p style="color:var(--text-muted);line-height:1.9;margin-bottom:24px;">At dataXphere, you won't be writing CRUD apps. You'll be building AI-powered healthcare platforms, billion-transaction financial systems, and products used by hundreds of thousands of real people.</p>
+        <p style="color:var(--text-muted);line-height:1.9;margin-bottom:32px;">We believe the best engineers grow fastest when they're surrounded by other exceptional engineers, given real ownership, and trusted to make decisions that matter. That's exactly the environment we've built.</p>
+        <div class="grid grid-2 gap-16">
+          <div class="feature-item" style="padding:16px 0;">
+            <div class="fi-icon"><i class="fas fa-rocket"></i></div>
+            <div><h4>Grow Fast</h4><p style="font-size:0.82rem;color:var(--text-muted);">Rapid career progression with clear track record visibility.</p></div>
+          </div>
+          <div class="feature-item" style="padding:16px 0;">
+            <div class="fi-icon"><i class="fas fa-brain"></i></div>
+            <div><h4>Learn Daily</h4><p style="font-size:0.82rem;color:var(--text-muted);">Work with cutting-edge AI and cloud technologies.</p></div>
+          </div>
+          <div class="feature-item" style="padding:16px 0;">
+            <div class="fi-icon"><i class="fas fa-globe"></i></div>
+            <div><h4>Global Impact</h4><p style="font-size:0.82rem;color:var(--text-muted);">Products used by people in 30+ countries.</p></div>
+          </div>
+          <div class="feature-item" style="padding:16px 0;">
+            <div class="fi-icon"><i class="fas fa-users"></i></div>
+            <div><h4>Great People</h4><p style="font-size:0.82rem;color:var(--text-muted);">Genuinely exceptional, kind, and curious teammates.</p></div>
+          </div>
+        </div>
+      </div>
+      <div data-reveal="right">
+        <div class="stats-grid">
+          <div class="stat-item"><div class="stat-number">50+</div><div class="stat-label">Team Members</div></div>
+          <div class="stat-item"><div class="stat-number">12+</div><div class="stat-label">Open Roles</div></div>
+          <div class="stat-item"><div class="stat-number">4.9/5</div><div class="stat-label">Glassdoor Rating</div></div>
+          <div class="stat-item"><div class="stat-number">100%</div><div class="stat-label">Remote Friendly</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Benefits -->
+<section class="section bg-alt">
+  <div class="container">
+    <div class="section-header center" data-reveal>
+      <div class="section-label"><i class="fas fa-gift"></i> Benefits</div>
+      <h2 class="section-title">Everything You Need to <span class="text-gradient">Do Your Best Work</span></h2>
+    </div>
+    <div class="grid grid-4 gap-20">
+      <div class="benefit-card" data-reveal data-delay="100"><span class="benefit-icon">💰</span><h4>Competitive Salary</h4><p>Top-of-market compensation benchmarked quarterly against industry data.</p></div>
+      <div class="benefit-card" data-reveal data-delay="200"><span class="benefit-icon">🌍</span><h4>Remote First</h4><p>Work from anywhere in India or globally. Full async-first culture.</p></div>
+      <div class="benefit-card" data-reveal data-delay="300"><span class="benefit-icon">📚</span><h4>Learning Budget</h4><p>₹50,000/year for courses, conferences, books, and certifications.</p></div>
+      <div class="benefit-card" data-reveal data-delay="400"><span class="benefit-icon">🏥</span><h4>Health Insurance</h4><p>Premium medical, dental, and vision coverage for you and your family.</p></div>
+      <div class="benefit-card" data-reveal data-delay="100"><span class="benefit-icon">🏖️</span><h4>Flexible PTO</h4><p>Unlimited paid time off. We trust you to manage your own schedule.</p></div>
+      <div class="benefit-card" data-reveal data-delay="200"><span class="benefit-icon">💻</span><h4>Premium Setup</h4><p>MacBook Pro, 4K monitor, and any peripherals you need to be productive.</p></div>
+      <div class="benefit-card" data-reveal data-delay="300"><span class="benefit-icon">📈</span><h4>Stock Options</h4><p>Every team member is a part-owner. ESOP for all permanent employees.</p></div>
+      <div class="benefit-card" data-reveal data-delay="400"><span class="benefit-icon">🎯</span><h4>Clear Progression</h4><p>Transparent career ladders with bi-annual reviews and salary growth.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Hiring Process -->
+<section class="section">
+  <div class="container">
+    <div class="section-header center" data-reveal>
+      <div class="section-label"><i class="fas fa-route"></i> Hiring Process</div>
+      <h2 class="section-title">Our Hiring Process is <span class="text-gradient">Fast & Respectful</span></h2>
+      <p class="section-subtitle">We value your time. Our entire process takes 10–14 days from first contact to offer.</p>
+    </div>
+    <div class="grid grid-2 gap-24">
+      <div data-reveal="left">
+        <div class="hiring-step"><div class="hs-num">1</div><div class="hs-content"><h4>Application Review</h4><p>We review every application personally. If your background aligns, you'll hear from us within 48 hours.</p></div></div>
+        <div class="hiring-step"><div class="hs-num">2</div><div class="hs-content"><h4>Intro Call (30 min)</h4><p>A quick chat with our recruiter to understand your background, interests, and answer your questions about us.</p></div></div>
+        <div class="hiring-step"><div class="hs-num">3</div><div class="hs-content"><h4>Technical Screen (60 min)</h4><p>A practical problem-solving session focused on real-world scenarios — no LeetCode grinding required.</p></div></div>
+      </div>
+      <div data-reveal="right">
+        <div class="hiring-step"><div class="hs-num">4</div><div class="hs-content"><h4>Team Interview (90 min)</h4><p>Meet the engineers you'd work with. Review a real project, discuss architecture decisions, and get a feel for our culture.</p></div></div>
+        <div class="hiring-step"><div class="hs-num">5</div><div class="hs-content"><h4>Take-Home Assignment (Optional)</h4><p>For senior roles, a short paid take-home task to demonstrate your real-world approach. Paid at ₹5,000.</p></div></div>
+        <div class="hiring-step"><div class="hs-num">6</div><div class="hs-content"><h4>Offer & Onboarding</h4><p>A competitive offer, transparent comp breakdown, and a structured 30-day onboarding plan so you hit the ground running.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Open Positions -->
+<section class="section bg-alt" id="openings">
+  <div class="container">
+    <div class="section-header center" data-reveal>
+      <div class="section-label"><i class="fas fa-briefcase"></i> Open Roles</div>
+      <h2 class="section-title">Current <span class="text-gradient">Openings</span></h2>
+      <p class="section-subtitle">Don't see the perfect role? Apply anyway — we hire great people first and find the right project second.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:12px;" data-reveal>
+
+      <div class="job-card">
+        <div class="jc-info">
+          <h3>Senior Full Stack Engineer (React + Node.js)</h3>
+          <div class="jc-meta">
+            <span><i class="fas fa-map-marker-alt"></i> Remote, India</span>
+            <span><i class="fas fa-users"></i> Engineering</span>
+            <span><i class="fas fa-code"></i> 4+ years experience</span>
+          </div>
+        </div>
+        <span class="jc-type">Full Time</span>
+        <a href="#apply" class="btn btn-primary btn-sm">Apply Now</a>
+      </div>
+
+      <div class="job-card">
+        <div class="jc-info">
+          <h3>AI/ML Engineer (LLMs & RAG Systems)</h3>
+          <div class="jc-meta">
+            <span><i class="fas fa-map-marker-alt"></i> Remote, India</span>
+            <span><i class="fas fa-users"></i> AI Practice</span>
+            <span><i class="fas fa-code"></i> 3+ years experience</span>
+          </div>
+        </div>
+        <span class="jc-type">Full Time</span>
+        <a href="#apply" class="btn btn-primary btn-sm">Apply Now</a>
+      </div>
+
+      <div class="job-card">
+        <div class="jc-info">
+          <h3>Flutter Mobile Developer</h3>
+          <div class="jc-meta">
+            <span><i class="fas fa-map-marker-alt"></i> Remote, India</span>
+            <span><i class="fas fa-users"></i> Mobile</span>
+            <span><i class="fas fa-code"></i> 2+ years experience</span>
+          </div>
+        </div>
+        <span class="jc-type">Full Time</span>
+        <a href="#apply" class="btn btn-primary btn-sm">Apply Now</a>
+      </div>
+
+      <div class="job-card">
+        <div class="jc-info">
+          <h3>UI/UX Designer (Product Design)</h3>
+          <div class="jc-meta">
+            <span><i class="fas fa-map-marker-alt"></i> Remote, India</span>
+            <span><i class="fas fa-users"></i> Design</span>
+            <span><i class="fas fa-code"></i> 3+ years experience</span>
+          </div>
+        </div>
+        <span class="jc-type">Full Time</span>
+        <a href="#apply" class="btn btn-primary btn-sm">Apply Now</a>
+      </div>
+
+      <div class="job-card">
+        <div class="jc-info">
+          <h3>DevOps / Cloud Engineer (AWS/Kubernetes)</h3>
+          <div class="jc-meta">
+            <span><i class="fas fa-map-marker-alt"></i> Remote, India</span>
+            <span><i class="fas fa-users"></i> Infrastructure</span>
+            <span><i class="fas fa-code"></i> 3+ years experience</span>
+          </div>
+        </div>
+        <span class="jc-type">Full Time</span>
+        <a href="#apply" class="btn btn-primary btn-sm">Apply Now</a>
+      </div>
+
+      <div class="job-card">
+        <div class="jc-info">
+          <h3>Data Engineer (dbt / Airflow / Snowflake)</h3>
+          <div class="jc-meta">
+            <span><i class="fas fa-map-marker-alt"></i> Remote, India</span>
+            <span><i class="fas fa-users"></i> Data Practice</span>
+            <span><i class="fas fa-code"></i> 2+ years experience</span>
+          </div>
+        </div>
+        <span class="jc-type">Full Time</span>
+        <a href="#apply" class="btn btn-primary btn-sm">Apply Now</a>
+      </div>
+
+      <div class="job-card">
+        <div class="jc-info">
+          <h3>Business Development Manager</h3>
+          <div class="jc-meta">
+            <span><i class="fas fa-map-marker-alt"></i> Bangalore / Remote</span>
+            <span><i class="fas fa-users"></i> Sales</span>
+            <span><i class="fas fa-code"></i> 3+ years B2B tech sales</span>
+          </div>
+        </div>
+        <span class="jc-type">Full Time</span>
+        <a href="#apply" class="btn btn-primary btn-sm">Apply Now</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Application Form -->
+<section class="section" id="apply">
+  <div class="container" style="max-width:800px;">
+    <div class="section-header center" data-reveal>
+      <div class="section-label"><i class="fas fa-paper-plane"></i> Apply</div>
+      <h2 class="section-title">Join the <span class="text-gradient">dataXphere Team</span></h2>
+      <p class="section-subtitle">Fill in your details and we'll get back to you within 48 hours.</p>
+    </div>
+    <div class="apply-form" data-reveal>
+      <form action="../backend/careers.php" method="POST" enctype="multipart/form-data">
+        <div class="grid grid-2 gap-16">
+          <div class="form-group">
+            <label class="form-label">Full Name *</label>
+            <input type="text" name="name" class="form-control" placeholder="Rahul Sharma" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email Address *</label>
+            <input type="email" name="email" class="form-control" placeholder="rahul@example.com" required>
+          </div>
+        </div>
+        <div class="grid grid-2 gap-16">
+          <div class="form-group">
+            <label class="form-label">Phone Number *</label>
+            <input type="tel" name="phone" class="form-control" placeholder="+91 9876543210" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Years of Experience *</label>
+            <select name="experience" class="form-control" required>
+              <option value="">Select experience</option>
+              <option value="0-1">0–1 years (Fresher)</option>
+              <option value="1-3">1–3 years (Junior)</option>
+              <option value="3-5">3–5 years (Mid-Level)</option>
+              <option value="5-8">5–8 years (Senior)</option>
+              <option value="8+">8+ years (Lead/Architect)</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Applying For *</label>
+          <select name="position" class="form-control" required>
+            <option value="">Select a role</option>
+            <option value="Senior Full Stack Engineer">Senior Full Stack Engineer</option>
+            <option value="AI/ML Engineer">AI/ML Engineer</option>
+            <option value="Flutter Mobile Developer">Flutter Mobile Developer</option>
+            <option value="UI/UX Designer">UI/UX Designer</option>
+            <option value="DevOps Engineer">DevOps / Cloud Engineer</option>
+            <option value="Data Engineer">Data Engineer</option>
+            <option value="Business Development Manager">Business Development Manager</option>
+            <option value="Other">Other / Open Application</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">LinkedIn Profile URL</label>
+          <input type="url" name="linkedin" class="form-control" placeholder="https://linkedin.com/in/yourprofile">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Portfolio / GitHub URL</label>
+          <input type="url" name="portfolio" class="form-control" placeholder="https://github.com/yourprofile">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Tell Us About Yourself *</label>
+          <textarea name="message" class="form-control" rows="5" placeholder="Share your background, what you're passionate about, and why you want to join dataXphere..." required></textarea>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Upload Your Resume (PDF, DOC, DOCX — Max 5MB)</label>
+          <input type="file" name="resume" accept=".pdf,.doc,.docx" class="form-control" style="padding:8px;">
+        </div>
+        <div class="form-group" style="display:flex;align-items:center;gap:10px;">
+          <input type="checkbox" id="agree" name="agree" required style="width:16px;height:16px;flex-shrink:0;accent-color:var(--primary);">
+          <label for="agree" style="font-size:0.82rem;color:var(--text-muted);">I agree to the <a href="#" style="color:var(--primary-light);">Privacy Policy</a> and consent to dataXphere processing my application data.</label>
+        </div>
+        <button type="submit" name="submit" class="btn btn-primary btn-lg" style="width:100%;justify-content:center;">
+          <i class="fas fa-paper-plane"></i> Submit Application
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="../index.html" class="footer-logo">data<span class="text-gradient">X</span>phere</a>
+        <p>Join 50+ engineers building products that impact millions of people worldwide.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="footer-links-col">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="process.html">Our Process</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="services.html">Custom Software</a></li>
+          <li><a href="services.html">Web Development</a></li>
+          <li><a href="services.html">Mobile Apps</a></li>
+          <li><a href="services.html">AI & ML</a></li>
+          <li><a href="services.html">Cloud Solutions</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="technologies.html">Technologies</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+      <div class="footer-newsletter">
+        <h5>Stay Updated</h5>
+        <p>Get the latest insights on AI and software engineering.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter your email">
+          <button type="submit">Subscribe</button>
+        </form>
+        <div class="footer-contact-info">
+          <p><i class="fas fa-envelope"></i> careers@dataxphere.in</p>
+          <p><i class="fas fa-phone"></i> +91 7007320632</p>
+          <p><i class="fas fa-map-marker-alt"></i> Bangalore, India</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 dataXphere. All Rights Reserved.</p>
+      <p>Built with passion for innovation.</p>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

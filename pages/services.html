@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="dataXphere Services — Custom Software, Web & Mobile Development, AI/ML, Cloud Solutions, Data Engineering, ERP, DevOps, and 22+ premium IT services.">
+  <title>Services — dataXphere</title>
+  <link rel="icon" href="../assets/images/image.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    .services-categories { display: flex; flex-direction: column; gap: 80px; }
+    .service-category-title {
+      font-size: 1.1rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.12em; color: var(--primary-light); margin-bottom: 32px;
+      padding-bottom: 12px; border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; gap: 10px;
+    }
+    .service-detail-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 36px;
+      transition: var(--transition); height: 100%;
+    }
+    .service-detail-card:hover { border-color: rgba(79,70,229,0.35); transform: translateY(-4px); box-shadow: var(--shadow-glow), var(--shadow-lg); }
+    .sdc-header { display: flex; align-items: flex-start; gap: 16px; margin-bottom: 20px; }
+    .sdc-icon { width: 56px; height: 56px; border-radius: var(--radius); font-size: 1.4rem; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .sdc-header h3 { font-size: 1.05rem; margin-bottom: 4px; }
+    .sdc-header .sdc-cat { font-size: 0.72rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.08em; }
+    .sdc-desc { font-size: 0.875rem; color: var(--text-muted); line-height: 1.8; margin-bottom: 20px; }
+    .sdc-benefits { margin-bottom: 20px; }
+    .sdc-benefits h4 { font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-2); margin-bottom: 10px; }
+    .sdc-benefits ul li { font-size: 0.82rem; color: var(--text-muted); padding: 4px 0; display: flex; align-items: center; gap: 8px; }
+    .sdc-benefits ul li::before { content: ''; width: 5px; height: 5px; border-radius: 50%; background: var(--primary-light); flex-shrink: 0; }
+    .sdc-tech { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px; }
+  </style>
+</head>
+<body>
+
+<div class="page-loader" id="pageLoader"><span class="loader-logo">dataXphere</span></div>
+
+<nav class="nav" id="mainNav">
+  <div class="nav-container">
+    <a href="../index.html" class="nav-logo">data<span class="text-gradient">X</span>phere</a>
+    <div class="nav-menu" id="navMenu">
+      <a href="../index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="services.html" class="nav-link">Services</a>
+      <a href="technologies.html" class="nav-link">Technologies</a>
+      <a href="portfolio.html" class="nav-link">Portfolio</a>
+      <a href="process.html" class="nav-link">Process</a>
+      <a href="blog.html" class="nav-link">Blog</a>
+      <a href="careers.html" class="nav-link">Careers</a>
+      <a href="contact.html" class="nav-link nav-cta">Contact Us</a>
+    </div>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" title="Toggle theme"><i class="fas fa-moon" id="themeIcon"></i></button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<!-- Page Hero -->
+<section class="page-hero">
+  <div class="page-hero-content container">
+    <div class="section-label" data-reveal><i class="fas fa-cogs"></i> What We Do</div>
+    <h1 data-reveal data-delay="100">Our <span class="text-gradient">Services</span></h1>
+    <p data-reveal data-delay="200">22 premium technology services covering the full spectrum of digital engineering — from concept to deployment to scale.</p>
+    <div class="breadcrumb-nav" data-reveal data-delay="300">
+      <a href="../index.html">Home</a><span class="sep">/</span><span>Services</span>
+    </div>
+  </div>
+</section>
+
+<!-- Services Grid -->
+<section class="section">
+  <div class="container">
+
+    <!-- Software Development -->
+    <div class="mb-40" data-reveal>
+      <div class="service-category-title"><i class="fas fa-code"></i> Software & Web Development</div>
+      <div class="grid grid-3 gap-24">
+
+        <div class="service-detail-card" data-reveal data-delay="100">
+          <div class="sdc-header">
+            <div class="sdc-icon" style="background:rgba(79,70,229,0.12);color:#6366F1;"><i class="fas fa-laptop-code"></i></div>
+            <div><h3>Custom Software Development</h3><div class="sdc-cat">Core Service</div></div>
+          </div>
+          <p class="sdc-desc">End-to-end bespoke software engineered precisely for your business needs. We architect, build, test, and deploy high-performance applications that solve real problems and scale with your growth.</p>
+          <div class="sdc-benefits"><h4>Key Benefits</h4><ul><li>Tailored to your exact requirements</li><li>No licensing fees — you own the code</li><li>Scalable architecture from day one</li><li>Full documentation and knowledge transfer</li></ul></div>
+          <div class="sdc-tech"><span class="tag">Python</span><span class="tag">Node.js</span><span class="tag">.NET</span><span class="tag">Java</span><span class="tag">GoLang</span></div>
+        </div>
+
+        <div class="service-detail-card" data-reveal data-delay="200">
+          <div class="sdc-header">
+            <div class="sdc-icon" style="background:rgba(124,58,237,0.12);color:#8B5CF6;"><i class="fas fa-globe"></i></div>
+            <div><h3>Web Development</h3><div class="sdc-cat">Core Service</div></div>
+          </div>
+          <p class="sdc-desc">Fast, SEO-optimised, and visually stunning web applications built with modern frameworks. From marketing sites to complex SaaS platforms, we deliver web experiences that convert and retain.</p>
+          <div class="sdc-benefits"><h4>Key Benefits</h4><ul><li>Core Web Vitals optimised for performance</li><li>Mobile-first, fully responsive design</li><li>SEO architecture built in</li><li>Accessibility (WCAG 2.1) compliant</li></ul></div>
+          <div class="sdc-tech"><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Tailwind</span><span class="tag">Vue</span></div>
+        </div>
+
+        <div class="service-detail-card" data-reveal data-delay="300">
+          <div class="sdc-header">
+            <div class="sdc-icon" style="background:rgba(34,211,238,0.12);color:#22D3EE;"><i class="fas fa-mobile-alt"></i></div>
+            <div><h3>Mobile App Development</h3><div class="sdc-cat">Core Service</div></div>
+          </div>
+          <p class="sdc-desc">Native and cross-platform mobile applications for iOS and Android that users love. We build mobile products with outstanding UX, offline capability, and blazing-fast performance.</p>
+          <div class="sdc-benefits"><h4>Key Benefits</h4><ul><li>Single codebase, dual platform coverage</li><li>Native performance with Flutter/RN</li><li>App Store submission and optimisation</li><li>Push notifications and analytics</li></ul></div>
+          <div class="sdc-tech"><span class="tag">Flutter</span><span class="tag">React Native</span><span class="tag">Swift</span><span class="tag">Kotlin</span></div>
+        </div>
+
+        <div class="service-detail-card" data-reveal data-delay="100">
+          <div class="sdc-header">
+            <div class="sdc-icon" style="background:rgba(16,185,129,0.12);color:#34D399;"><i class="fas fa-shopping-cart"></i></div>
+            <div><h3>E-Commerce Development</h3><div class="sdc-cat">Core Service</div></div>
+          </div>
+          <p class="sdc-desc">High-converting online stores and marketplaces with seamless checkout experiences, inventory management, and powerful analytics to drive revenue growth.</p>
+          <div class="sdc-benefits"><h4>Key Benefits</h4><ul><li>Conversion-optimised checkout flows</li><li>Multi-vendor marketplace support</li><li>Integrated payment gateways</li><li>Real-time inventory & order management</li></ul></div>
+          <div class="sdc-tech"><span class="tag">Shopify</span><span class="tag">WooCommerce</span><span class="tag">Next.js</span><span class="tag">Stripe</span></div>
+        </div>
+
+        <div class="service-detail-card" data-reveal data-delay="200">
+          <div class="sdc-header">
+            <div class="sdc-icon" style="background:rgba(245,158,11,0.12);color:#FCD34D;"><i class="fas fa-server"></i></div>
+            <div><h3>SaaS Development</h3><div class="sdc-cat">Core Service</div></div>
+          </div>
+          <p class="sdc-desc">Build scalable, multi-tenant SaaS products with subscription management, billing, onboarding flows, and the infrastructure to grow from 10 to 10,000 customers.</p>
+          <div class="sdc-benefits"><h4>Key Benefits</h4><ul><li>Multi-tenant architecture</li><li>Stripe/Paddle billing integration</li><li>Automated user onboarding</li><li>Analytics and usage dashboards</li></ul></div>
+          <div class="sdc-tech"><span class="tag">Node.js</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">Stripe</span><span class="tag">AWS</span></div>
+        </div>
+
+        <div class="service-detail-card" data-reveal data-delay="300">
+          <div class="sdc-header">
+            <div class="sdc-icon" style="background:rgba(239,68,68,0.12);color:#F87171;"><i class="fas fa-plug"></i></div>
+            <div><h3>API Development & Integration</h3><div class="sdc-cat">Core Service</div></div>
+          </div>
+          <p class="sdc-desc">Design and build robust, well-documented RESTful and GraphQL APIs. Integrate third-party services, payment providers, and enterprise systems seamlessly.</p>
+          <div class="sdc-benefits"><h4>Key Benefits</h4><ul><li>OpenAPI/Swagger documentation</li><li>Rate limiting and security controls</li><li>Webhook and event-driven patterns</li><li>SDK generation for multiple languages</li></ul></div>
+          <div class="sdc-tech"><span class="tag">REST</span><span class="tag">GraphQL</span><span class="tag">FastAPI</span><span class="tag">NestJS</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- AI Section -->
+    <div class="mb-40" data-reveal>
+      <div class="service-category-title"><i class="fas fa-brain"></i> Artificial Intelligence & Machine Learning</div>
+      <div class="grid grid-3 gap-24">
+
+        <div class="service-detail-card" data-reveal data-delay="100">
+          <div class="sdc-header">
+            <div class="sdc-icon" style="background:rgba(79,70,229,0.15);color:#818CF8;"><i class="fas fa-brain"></i></div>
+            <div><h3>AI & Machine Learning</h3><div class="sdc-cat">AI Practice</div></div>
+          </div>
+          <p class="sdc-desc">Custom ML models, predictive analytics, and intelligent automation that give your business a data-driven edge. From classification and regression to neural networks and transformers.</p>
+          <div class="sdc-benefits"><h4>Key Benefits</h4><ul><li>Custom model training on your data</li><li>MLOps pipelines for continuous improvement</li><li>Explainable AI for compliance</li><li>Edge deployment support</li></ul></div>
+          <div class="sdc-tech"><span class="tag">TensorFlow</span><span class="tag">PyTorch</span><span class="tag">Scikit-learn</span><span class="tag">HuggingFace</span></div>
+        </div>
+
+        <div class="service-detail-card" data-reveal data-delay="200">
+          <div class="sdc-header">
+            <div class="sdc-icon" style="background:rgba(124,58,237,0.15);color:#A78BFA;"><i class="fas fa-magic"></i></div>
+            <div><h3>Generative AI Solutions</h3><div class="sdc-cat">AI Practice</div></div>
+          </div>
+          <p class="sdc-desc">Build powerful GenAI applications using GPT-4, Claude, Gemini, and open-source models. RAG pipelines, semantic search, document intelligence, and multi-modal AI products.</p>
+          <div class="sdc-benefits"><h4>Key Benefits</h4><ul><li>Retrieval-Augmented Generation (RAG)</li><li>Fine-tuning on proprietary data</li><li>Multi-modal (text + image + audio)</li><li>Cost-optimised LLM routing</li></ul></div>
+          <div class="sdc-tech"><span class="tag">OpenAI</span><span class="tag">LangChain</span><span class="tag">Pinecone</span><span class="tag">ChromaDB</span><span class="tag">Claude</span></div>
+        </div>
+
+        <div class="service-detail-card" data-reveal data-delay="300">
+          <div class="sdc-header">
+            <div class="sdc-icon" style="background:rgba(34,211,238,0.12);color:#22D3EE;"><i class="fas fa-robot"></i></div>
+            <div><h3>AI Chatbot Development</h3><div class="sdc-cat">AI Practice</div></div>
+          </div>
+          <p class="sdc-desc">Intelligent conversational AI that handles customer support, lead qualification, HR queries, and more — with human-like accuracy and 24/7 availability.</p>
+          <div class="sdc-benefits"><h4>Key Benefits</h4><ul><li>Multi-channel deployment (web, WhatsApp, Slack)</li><li>CRM and ticketing system integration</li><li>Sentiment analysis and escalation</li><li>Continuous learning from interactions</li></ul></div>
+          <div class="sdc-tech"><span class="tag">OpenAI</span><span class="tag">Dialogflow</span><span class="tag">LangChain</span><span class="tag">Twilio</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cloud & Enterprise -->
+    <div class="mb-40" data-reveal>
+      <div class="service-category-title"><i class="fas fa-cloud"></i> Cloud, DevOps & Enterprise</div>
+      <div class="grid grid-3 gap-24">
+
+        <div class="service-detail-card" data-reveal data-delay="100">
+          <div class="sdc-header">
+            <div class="sdc-icon" style="background:rgba(245,158,11,0.12);color:#FCD34D;"><i class="fas fa-cloud"></i></div>
+            <div><h3>Cloud Solutions</h3><div class="sdc-cat">Infrastructure</div></div>
+          </div>
+          <p class="sdc-desc">Design, migrate, and optimise cloud infrastructure. Whether you're starting fresh or migrating a complex legacy system, we build resilient, cost-efficient cloud environments.</p>
+          <div class="sdc-benefits"><h4>Key Benefits</h4><ul><li>Multi-cloud and hybrid architectures</li><li>Cost optimisation (up to 40% reduction)</li><li>High availability and disaster recovery</li><li>Compliance and security controls</li></ul></div>
+          <div class="sdc-tech"><span class="tag">AWS</span><span class="tag">Azure</span><span class="tag">GCP</span><span class="tag">Terraform</span></div>
+        </div>
+
+        <div class="service-detail-card" data-reveal data-delay="200">
+          <div class="sdc-header">
+            <div class="sdc-icon" style="background:rgba(16,185,129,0.12);color:#34D399;"><i class="fas fa-cogs"></i></div>
+            <div><h3>DevOps & Automation</h3><div class="sdc-cat">Infrastructure</div></div>
+          </div>
+          <p class="sdc-desc">Streamline your entire software delivery lifecycle with automated CI/CD pipelines, infrastructure as code, and comprehensive monitoring that keeps your systems healthy.</p>
+          <div class="sdc-benefits"><h4>Key Benefits</h4><ul><li>10x faster release cycles</li><li>Automated testing and quality gates</li><li>Zero-downtime deployments</li><li>Real-time alerting and dashboards</li></ul></div>
+          <div class="sdc-tech"><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">GitHub Actions</span><span class="tag">Jenkins</span></div>
+        </div>
+
+        <div class="service-detail-card" data-reveal data-delay="300">
+          <div class="sdc-header">
+            <div class="sdc-icon" style="background:rgba(79,70,229,0.12);color:#6366F1;"><i class="fas fa-building"></i></div>
+            <div><h3>Enterprise Solutions</h3><div class="sdc-cat">Enterprise</div></div>
+          </div>
+          <p class="sdc-desc">Large-scale enterprise application development including portals, workflow automation, legacy modernisation, and system integration that transforms how organisations operate.</p>
+          <div class="sdc-benefits"><h4>Key Benefits</h4><ul><li>Microservices and event-driven patterns</li><li>Legacy system modernisation</li><li>Enterprise SSO and RBAC</li><li>Audit trails and compliance reporting</li></ul></div>
+          <div class="sdc-tech"><span class="tag">.NET</span><span class="tag">Java Spring</span><span class="tag">Kafka</span><span class="tag">Oracle</span></div>
+        </div>
+
+        <div class="service-detail-card" data-reveal data-delay="100">
+          <div class="sdc-header">
+            <div class="sdc-icon" style="background:rgba(239,68,68,0.12);color:#F87171;"><i class="fas fa-tasks"></i></div>
+            <div><h3>ERP & CRM Development</h3><div class="sdc-cat">Enterprise</div></div>
+          </div>
+          <p class="sdc-desc">Custom ERP and CRM systems tailored to your business processes. Eliminate the vendor lock-in, reduce licensing costs, and build exactly what your operations need.</p>
+          <div class="sdc-benefits"><h4>Key Benefits</h4><ul><li>Custom workflows and approval chains</li><li>Real-time reporting and KPI dashboards</li><li>Mobile-first field operations</li><li>Third-party integrations (QuickBooks, Salesforce)</li></ul></div>
+          <div class="sdc-tech"><span class="tag">Node.js</span><span class="tag">React</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span></div>
+        </div>
+
+        <div class="service-detail-card" data-reveal data-delay="200">
+          <div class="sdc-header">
+            <div class="sdc-icon" style="background:rgba(34,211,238,0.12);color:#22D3EE;"><i class="fas fa-database"></i></div>
+            <div><h3>Database Design & Engineering</h3><div class="sdc-cat">Infrastructure</div></div>
+          </div>
+          <p class="sdc-desc">Architect performant, scalable databases. Whether it's schema design, query optimisation, data migration, or setting up replication, we ensure your data layer is rock-solid.</p>
+          <div class="sdc-benefits"><h4>Key Benefits</h4><ul><li>Query performance optimisation</li><li>Automated backups and point-in-time recovery</li><li>Read replicas and sharding strategies</li><li>Data migration with zero downtime</li></ul></div>
+          <div class="sdc-tech"><span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">MySQL</span><span class="tag">Redis</span><span class="tag">Supabase</span></div>
+        </div>
+
+        <div class="service-detail-card" data-reveal data-delay="300">
+          <div class="sdc-header">
+            <div class="sdc-icon" style="background:rgba(124,58,237,0.12);color:#8B5CF6;"><i class="fas fa-wrench"></i></div>
+            <div><h3>Maintenance & Support</h3><div class="sdc-cat">Post-Launch</div></div>
+          </div>
+          <p class="sdc-desc">24/7 monitoring, bug fixes, performance tuning, security patches, and feature enhancements. We keep your systems running at peak performance long after launch.</p>
+          <div class="sdc-benefits"><h4>Key Benefits</h4><ul><li>SLA-backed response times</li><li>Proactive performance monitoring</li><li>Security vulnerability patching</li><li>Dedicated support engineer</li></ul></div>
+          <div class="sdc-tech"><span class="tag">Datadog</span><span class="tag">PagerDuty</span><span class="tag">Grafana</span><span class="tag">Sentry</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Data & Design -->
+    <div class="mb-40" data-reveal>
+      <div class="service-category-title"><i class="fas fa-chart-bar"></i> Data, Design & Consulting</div>
+      <div class="grid grid-3 gap-24">
+
+        <div class="service-detail-card" data-reveal data-delay="100">
+          <div class="sdc-header">
+            <div class="sdc-icon" style="background:rgba(79,70,229,0.12);color:#6366F1;"><i class="fas fa-network-wired"></i></div>
+            <div><h3>Data Engineering</h3><div class="sdc-cat">Data Practice</div></div>
+          </div>
+          <p class="sdc-desc">Build robust data pipelines, lakes, and warehouses that transform raw data into a strategic asset. We implement modern data stacks that are reliable, observable, and cost-efficient.</p>
+          <div class="sdc-benefits"><h4>Key Benefits</h4><ul><li>Real-time and batch pipeline design</li><li>Data quality monitoring</li><li>Schema evolution management</li><li>dbt-based transformation layers</li></ul></div>
+          <div class="sdc-tech"><span class="tag">Apache Spark</span><span class="tag">Airflow</span><span class="tag">dbt</span><span class="tag">Snowflake</span></div>
+        </div>
+
+        <div class="service-detail-card" data-reveal data-delay="200">
+          <div class="sdc-header">
+            <div class="sdc-icon" style="background:rgba(16,185,129,0.12);color:#34D399;"><i class="fas fa-chart-pie"></i></div>
+            <div><h3>Business Intelligence & Analytics</h3><div class="sdc-cat">Data Practice</div></div>
+          </div>
+          <p class="sdc-desc">Turn your data into decisions. We build BI platforms, predictive models, and interactive dashboards that give leadership the insight needed to move fast and stay ahead.</p>
+          <div class="sdc-benefits"><h4>Key Benefits</h4><ul><li>Executive dashboards and KPI tracking</li><li>Predictive forecasting models</li><li>Self-service analytics for non-technical teams</li><li>Automated reporting and alerts</li></ul></div>
+          <div class="sdc-tech"><span class="tag">Tableau</span><span class="tag">Power BI</span><span class="tag">Metabase</span><span class="tag">Looker</span></div>
+        </div>
+
+        <div class="service-detail-card" data-reveal data-delay="300">
+          <div class="sdc-header">
+            <div class="sdc-icon" style="background:rgba(245,158,11,0.12);color:#FCD34D;"><i class="fas fa-tachometer-alt"></i></div>
+            <div><h3>Dashboard Development</h3><div class="sdc-cat">Data Practice</div></div>
+          </div>
+          <p class="sdc-desc">Custom analytics dashboards with real-time data visualisation, drill-down capabilities, and role-based access. From operational dashboards to C-suite reporting suites.</p>
+          <div class="sdc-benefits"><h4>Key Benefits</h4><ul><li>Real-time data streaming</li><li>Customisable widget libraries</li><li>Multi-tenant data isolation</li><li>Export and scheduling</li></ul></div>
+          <div class="sdc-tech"><span class="tag">React</span><span class="tag">D3.js</span><span class="tag">Recharts</span><span class="tag">WebSockets</span></div>
+        </div>
+
+        <div class="service-detail-card" data-reveal data-delay="100">
+          <div class="sdc-header">
+            <div class="sdc-icon" style="background:rgba(124,58,237,0.12);color:#8B5CF6;"><i class="fas fa-paint-brush"></i></div>
+            <div><h3>UI/UX Design</h3><div class="sdc-cat">Design</div></div>
+          </div>
+          <p class="sdc-desc">Human-centred design that delights users and drives conversion. We create design systems, wireframes, prototypes, and pixel-perfect UI for web and mobile.</p>
+          <div class="sdc-benefits"><h4>Key Benefits</h4><ul><li>User research and persona development</li><li>Design system creation (Figma)</li><li>Usability testing and iteration</li><li>WCAG accessibility compliance</li></ul></div>
+          <div class="sdc-tech"><span class="tag">Figma</span><span class="tag">Adobe XD</span><span class="tag">Storybook</span><span class="tag">Zeplin</span></div>
+        </div>
+
+        <div class="service-detail-card" data-reveal data-delay="200">
+          <div class="sdc-header">
+            <div class="sdc-icon" style="background:rgba(34,211,238,0.12);color:#22D3EE;"><i class="fas fa-users-cog"></i></div>
+            <div><h3>Staff Augmentation</h3><div class="sdc-cat">Consulting</div></div>
+          </div>
+          <p class="sdc-desc">Extend your engineering team with pre-vetted, senior-level developers, architects, and data scientists. Get the exact skills you need, when you need them, fully integrated with your team.</p>
+          <div class="sdc-benefits"><h4>Key Benefits</h4><ul><li>Pre-vetted senior engineers</li><li>2-week onboarding guarantee</li><li>Flexible engagement models</li><li>Full IP and code ownership</li></ul></div>
+          <div class="sdc-tech"><span class="tag">React</span><span class="tag">Python</span><span class="tag">Node.js</span><span class="tag">Flutter</span><span class="tag">AWS</span></div>
+        </div>
+
+        <div class="service-detail-card" data-reveal data-delay="300">
+          <div class="sdc-header">
+            <div class="sdc-icon" style="background:rgba(79,70,229,0.12);color:#6366F1;"><i class="fas fa-lightbulb"></i></div>
+            <div><h3>IT Consulting</h3><div class="sdc-cat">Consulting</div></div>
+          </div>
+          <p class="sdc-desc">Strategic technology advisory from CTOs and senior architects who've built real products. Architecture reviews, technology selection, digital transformation roadmaps, and engineering audits.</p>
+          <div class="sdc-benefits"><h4>Key Benefits</h4><ul><li>Vendor-neutral technology advice</li><li>Architecture and security audits</li><li>Digital transformation roadmaps</li><li>Engineering team structure consulting</li></ul></div>
+          <div class="sdc-tech"><span class="tag">Architecture</span><span class="tag">Security</span><span class="tag">Strategy</span><span class="tag">Agile</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-box" data-reveal="scale">
+      <h2>Not Sure Which Service You Need?</h2>
+      <p>Our technology consultants will analyse your challenges and recommend the right solution. Book a free 60-minute strategy call.</p>
+      <div class="cta-btns">
+        <a href="contact.html" class="btn-white"><i class="fas fa-calendar-check"></i> Book Free Strategy Call</a>
+        <a href="process.html" class="btn-outline-white"><i class="fas fa-sitemap"></i> How We Work</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="../index.html" class="footer-logo">data<span class="text-gradient">X</span>phere</a>
+        <p>22 premium technology services. One trusted partner.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="footer-links-col">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="process.html">Our Process</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="services.html">Custom Software</a></li>
+          <li><a href="services.html">Web Development</a></li>
+          <li><a href="services.html">Mobile Apps</a></li>
+          <li><a href="services.html">AI & ML</a></li>
+          <li><a href="services.html">Cloud Solutions</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="technologies.html">Technologies</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+      <div class="footer-newsletter">
+        <h5>Stay Updated</h5>
+        <p>Get the latest insights on AI and software engineering.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter your email">
+          <button type="submit">Subscribe</button>
+        </form>
+        <div class="footer-contact-info">
+          <p><i class="fas fa-envelope"></i> shivam@dataxphere.in</p>
+          <p><i class="fas fa-phone"></i> +91 7007320632</p>
+          <p><i class="fas fa-map-marker-alt"></i> Bangalore, India</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 dataXphere. All Rights Reserved.</p>
+      <p>Built with passion for innovation.</p>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

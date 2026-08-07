@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="dataXphere Portfolio — Case studies from healthcare, finance, education, retail, AI and more. See how we've transformed businesses with technology.">
+  <title>Portfolio — dataXphere</title>
+  <link rel="icon" href="../assets/images/image.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    .portfolio-detail {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); overflow: hidden;
+      transition: var(--transition);
+    }
+    .portfolio-detail:hover { border-color: var(--border-2); box-shadow: var(--shadow-lg); }
+    .pd-cover { height: 280px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+    .pd-cover i { font-size: 5rem; color: rgba(255,255,255,0.2); position: relative; z-index: 1; }
+    .pd-cover::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to bottom, transparent 50%, rgba(0,0,0,0.6)); }
+    .pd-badge { position: absolute; top: 20px; left: 20px; z-index: 2; }
+    .pd-body { padding: 32px; }
+    .pd-industry { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 8px; }
+    .pd-body h3 { font-size: 1.2rem; margin-bottom: 12px; }
+    .pd-body .pd-desc { font-size: 0.875rem; color: var(--text-muted); line-height: 1.8; margin-bottom: 20px; }
+    .pd-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 20px; }
+    .pd-meta-item label { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-muted); display: block; margin-bottom: 4px; }
+    .pd-meta-item p { font-size: 0.82rem; color: var(--text-2); }
+    .pd-result { background: rgba(16,185,129,0.08); border: 1px solid rgba(16,185,129,0.15); border-radius: var(--radius); padding: 12px 16px; margin-bottom: 20px; }
+    .pd-result strong { font-size: 0.8rem; font-weight: 700; color: #34D399; display: flex; align-items: center; gap: 6px; }
+    .pd-result strong i { font-size: 0.75rem; }
+    .pd-result p { font-size: 0.82rem; color: var(--text-muted); margin-top: 4px; }
+    .pd-tech { display: flex; flex-wrap: wrap; gap: 6px; }
+  </style>
+</head>
+<body>
+
+<div class="page-loader" id="pageLoader"><span class="loader-logo">dataXphere</span></div>
+
+<nav class="nav" id="mainNav">
+  <div class="nav-container">
+    <a href="../index.html" class="nav-logo">data<span class="text-gradient">X</span>phere</a>
+    <div class="nav-menu" id="navMenu">
+      <a href="../index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="services.html" class="nav-link">Services</a>
+      <a href="technologies.html" class="nav-link">Technologies</a>
+      <a href="portfolio.html" class="nav-link">Portfolio</a>
+      <a href="process.html" class="nav-link">Process</a>
+      <a href="blog.html" class="nav-link">Blog</a>
+      <a href="careers.html" class="nav-link">Careers</a>
+      <a href="contact.html" class="nav-link nav-cta">Contact Us</a>
+    </div>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" title="Toggle theme"><i class="fas fa-moon" id="themeIcon"></i></button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<!-- Page Hero -->
+<section class="page-hero">
+  <div class="page-hero-content container">
+    <div class="section-label" data-reveal><i class="fas fa-briefcase"></i> Our Work</div>
+    <h1 data-reveal data-delay="100">Our <span class="text-gradient">Portfolio</span></h1>
+    <p data-reveal data-delay="200">Real products, real results. Explore our case studies across 9 industries and 720+ completed projects.</p>
+    <div class="breadcrumb-nav" data-reveal data-delay="300">
+      <a href="../index.html">Home</a><span class="sep">/</span><span>Portfolio</span>
+    </div>
+  </div>
+</section>
+
+<!-- Stats Bar -->
+<section class="section-sm bg-alt" style="padding:40px 0;">
+  <div class="container">
+    <div class="stats-grid" data-reveal>
+      <div class="stat-item"><div class="stat-number"><span data-target="720">0</span>+</div><div class="stat-label">Projects Delivered</div></div>
+      <div class="stat-item"><div class="stat-number"><span data-target="9">0</span>+</div><div class="stat-label">Industries Served</div></div>
+      <div class="stat-item"><div class="stat-number"><span data-target="30">0</span>+</div><div class="stat-label">Countries</div></div>
+      <div class="stat-item"><div class="stat-number"><span data-target="98">0</span>%</div><div class="stat-label">Client Satisfaction</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Portfolio Grid -->
+<section class="section">
+  <div class="container">
+
+    <!-- Filter Tabs -->
+    <div class="filter-tabs" data-reveal>
+      <button class="filter-tab active" data-filter="all">All Projects</button>
+      <button class="filter-tab" data-filter="healthcare">Healthcare</button>
+      <button class="filter-tab" data-filter="finance">Finance</button>
+      <button class="filter-tab" data-filter="education">Education</button>
+      <button class="filter-tab" data-filter="retail">Retail</button>
+      <button class="filter-tab" data-filter="logistics">Logistics</button>
+      <button class="filter-tab" data-filter="ai">AI Products</button>
+    </div>
+
+    <div class="grid grid-3 gap-24" id="portfolioGrid">
+
+      <!-- Healthcare -->
+      <div class="portfolio-detail" data-category="healthcare" data-reveal data-delay="100">
+        <div class="pd-cover" style="background:linear-gradient(135deg,#4F46E5,#7C3AED);">
+          <i class="fas fa-heartbeat"></i>
+          <div class="pd-badge"><span class="chip chip-success"><i class="fas fa-check"></i> Delivered</span></div>
+        </div>
+        <div class="pd-body">
+          <div class="pd-industry">Healthcare</div>
+          <h3>MediSync AI — Patient Intelligence Platform</h3>
+          <p class="pd-desc">An AI-powered diagnostic assistance and patient data management platform deployed across 50 hospitals in India, helping clinicians make faster and more accurate decisions.</p>
+          <div class="pd-meta">
+            <div class="pd-meta-item"><label>Challenge</label><p>Fragmented patient records and delayed diagnostics costing clinician hours daily</p></div>
+            <div class="pd-meta-item"><label>Solution</label><p>Unified data platform with ML-powered diagnostic suggestions and real-time alerts</p></div>
+          </div>
+          <div class="pd-result">
+            <strong><i class="fas fa-chart-line"></i> Results Achieved</strong>
+            <p>40% reduction in misdiagnosis, 35% decrease in admin time, 50+ hospitals onboarded in 6 months</p>
+          </div>
+          <div class="pd-tech"><span class="tag">Python</span><span class="tag">TensorFlow</span><span class="tag">React</span><span class="tag">AWS</span><span class="tag">PostgreSQL</span></div>
+        </div>
+      </div>
+
+      <!-- Finance -->
+      <div class="portfolio-detail" data-category="finance" data-reveal data-delay="200">
+        <div class="pd-cover" style="background:linear-gradient(135deg,#0891B2,#4F46E5);">
+          <i class="fas fa-university"></i>
+          <div class="pd-badge"><span class="chip chip-success"><i class="fas fa-check"></i> Delivered</span></div>
+        </div>
+        <div class="pd-body">
+          <div class="pd-industry">Finance</div>
+          <h3>FinTrack Pro — Banking Intelligence Suite</h3>
+          <p class="pd-desc">Real-time fraud detection, risk analytics, and automated compliance reporting platform for a leading fintech processing $2B+ in daily transactions.</p>
+          <div class="pd-meta">
+            <div class="pd-meta-item"><label>Challenge</label><p>Legacy fraud detection missing 23% of fraudulent transactions causing millions in losses</p></div>
+            <div class="pd-meta-item"><label>Solution</label><p>ML-based anomaly detection with sub-50ms response time and regulatory reporting automation</p></div>
+          </div>
+          <div class="pd-result">
+            <strong><i class="fas fa-chart-line"></i> Results Achieved</strong>
+            <p>99.2% fraud detection rate, $4M annual loss prevention, 80% faster compliance reporting</p>
+          </div>
+          <div class="pd-tech"><span class="tag">Node.js</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">Azure</span><span class="tag">Kafka</span></div>
+        </div>
+      </div>
+
+      <!-- Education -->
+      <div class="portfolio-detail" data-category="education" data-reveal data-delay="300">
+        <div class="pd-cover" style="background:linear-gradient(135deg,#059669,#0891B2);">
+          <i class="fas fa-graduation-cap"></i>
+          <div class="pd-badge"><span class="chip chip-success"><i class="fas fa-check"></i> Delivered</span></div>
+        </div>
+        <div class="pd-body">
+          <div class="pd-industry">Education</div>
+          <h3>EduFlow — Adaptive Learning Platform</h3>
+          <p class="pd-desc">AI-driven personalised learning platform that adapts content difficulty in real-time based on student performance, serving 200,000+ students across India and SE Asia.</p>
+          <div class="pd-meta">
+            <div class="pd-meta-item"><label>Challenge</label><p>One-size-fits-all curriculum causing high dropout rates and poor learning outcomes</p></div>
+            <div class="pd-meta-item"><label>Solution</label><p>GPT-powered content adaptation with real-time performance analytics and gamification</p></div>
+          </div>
+          <div class="pd-result">
+            <strong><i class="fas fa-chart-line"></i> Results Achieved</strong>
+            <p>63% improvement in course completion, 45% better test scores, 200K+ active learners</p>
+          </div>
+          <div class="pd-tech"><span class="tag">Next.js</span><span class="tag">OpenAI</span><span class="tag">MongoDB</span><span class="tag">GCP</span><span class="tag">Flutter</span></div>
+        </div>
+      </div>
+
+      <!-- Retail -->
+      <div class="portfolio-detail" data-category="retail" data-reveal data-delay="100">
+        <div class="pd-cover" style="background:linear-gradient(135deg,#DC2626,#EA580C);">
+          <i class="fas fa-shopping-cart"></i>
+          <div class="pd-badge"><span class="chip chip-success"><i class="fas fa-check"></i> Delivered</span></div>
+        </div>
+        <div class="pd-body">
+          <div class="pd-industry">Retail</div>
+          <h3>ShopSmart — Omnichannel Commerce Platform</h3>
+          <p class="pd-desc">Multi-vendor marketplace with AI-powered recommendations, real-time inventory sync across 200+ stores, and integrated logistics management.</p>
+          <div class="pd-meta">
+            <div class="pd-meta-item"><label>Challenge</label><p>Disconnected inventory, lost sales, and poor personalisation driving 30% cart abandonment</p></div>
+            <div class="pd-meta-item"><label>Solution</label><p>Unified commerce platform with AI recommendations and automated reorder management</p></div>
+          </div>
+          <div class="pd-result">
+            <strong><i class="fas fa-chart-line"></i> Results Achieved</strong>
+            <p>52% increase in conversion rate, cart abandonment down to 18%, 3x revenue in 12 months</p>
+          </div>
+          <div class="pd-tech"><span class="tag">Next.js</span><span class="tag">Node.js</span><span class="tag">Redis</span><span class="tag">Stripe</span><span class="tag">Elasticsearch</span></div>
+        </div>
+      </div>
+
+      <!-- Logistics -->
+      <div class="portfolio-detail" data-category="logistics" data-reveal data-delay="200">
+        <div class="pd-cover" style="background:linear-gradient(135deg,#7C3AED,#2563EB);">
+          <i class="fas fa-truck"></i>
+          <div class="pd-badge"><span class="chip chip-success"><i class="fas fa-check"></i> Delivered</span></div>
+        </div>
+        <div class="pd-body">
+          <div class="pd-industry">Logistics</div>
+          <h3>LogiTrack — Supply Chain Intelligence</h3>
+          <p class="pd-desc">End-to-end supply chain visibility platform with AI-powered demand forecasting, route optimisation, and real-time shipment tracking for a 500-truck fleet.</p>
+          <div class="pd-meta">
+            <div class="pd-meta-item"><label>Challenge</label><p>Blind spots in supply chain causing $2M in annual waste from delays and over-stocking</p></div>
+            <div class="pd-meta-item"><label>Solution</label><p>IoT-integrated tracking with ML demand forecasting and automated dispatch optimisation</p></div>
+          </div>
+          <div class="pd-result">
+            <strong><i class="fas fa-chart-line"></i> Results Achieved</strong>
+            <p>28% reduction in fuel costs, 95% on-time delivery rate, $1.8M annual savings</p>
+          </div>
+          <div class="pd-tech"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">PostgreSQL</span><span class="tag">AWS IoT</span></div>
+        </div>
+      </div>
+
+      <!-- AI Product -->
+      <div class="portfolio-detail" data-category="ai" data-reveal data-delay="300">
+        <div class="pd-cover" style="background:linear-gradient(135deg,#6D28D9,#DB2777);">
+          <i class="fas fa-brain"></i>
+          <div class="pd-badge"><span class="chip chip-success"><i class="fas fa-check"></i> Delivered</span></div>
+        </div>
+        <div class="pd-body">
+          <div class="pd-industry">AI Products</div>
+          <h3>DocuMind — Enterprise Document Intelligence</h3>
+          <p class="pd-desc">RAG-powered document intelligence platform that allows teams to query thousands of internal documents in natural language — contracts, policies, reports, and more.</p>
+          <div class="pd-meta">
+            <div class="pd-meta-item"><label>Challenge</label><p>Legal team spending 20+ hours weekly searching through 50,000+ documents for precedents</p></div>
+            <div class="pd-meta-item"><label>Solution</label><p>Vector search + GPT-4 RAG pipeline with role-based access and audit trail</p></div>
+          </div>
+          <div class="pd-result">
+            <strong><i class="fas fa-chart-line"></i> Results Achieved</strong>
+            <p>90% reduction in document search time, $400K annual productivity savings, 99% accuracy</p>
+          </div>
+          <div class="pd-tech"><span class="tag">OpenAI GPT-4</span><span class="tag">LangChain</span><span class="tag">Pinecone</span><span class="tag">FastAPI</span><span class="tag">React</span></div>
+        </div>
+      </div>
+
+      <!-- Real Estate -->
+      <div class="portfolio-detail" data-category="retail" data-reveal data-delay="100">
+        <div class="pd-cover" style="background:linear-gradient(135deg,#0F766E,#0891B2);">
+          <i class="fas fa-building"></i>
+          <div class="pd-badge"><span class="chip chip-success"><i class="fas fa-check"></i> Delivered</span></div>
+        </div>
+        <div class="pd-body">
+          <div class="pd-industry">Real Estate</div>
+          <h3>PropVision — Real Estate Intelligence Platform</h3>
+          <p class="pd-desc">AI-powered property valuation, market analytics, and deal management platform used by 1,200+ real estate agents to close deals faster and smarter.</p>
+          <div class="pd-meta">
+            <div class="pd-meta-item"><label>Challenge</label><p>Agents relying on outdated CMAs and missing 30% of qualified leads due to poor follow-up systems</p></div>
+            <div class="pd-meta-item"><label>Solution</label><p>Automated valuation model with CRM integration, AI-powered lead scoring, and deal pipeline</p></div>
+          </div>
+          <div class="pd-result">
+            <strong><i class="fas fa-chart-line"></i> Results Achieved</strong>
+            <p>22% faster deal closure, 41% increase in agent revenue, 1,200+ active users in 6 months</p>
+          </div>
+          <div class="pd-tech"><span class="tag">Python</span><span class="tag">React</span><span class="tag">PostgreSQL</span><span class="tag">Mapbox</span><span class="tag">AWS</span></div>
+        </div>
+      </div>
+
+      <!-- Manufacturing -->
+      <div class="portfolio-detail" data-category="logistics" data-reveal data-delay="200">
+        <div class="pd-cover" style="background:linear-gradient(135deg,#B45309,#D97706);">
+          <i class="fas fa-industry"></i>
+          <div class="pd-badge"><span class="chip chip-success"><i class="fas fa-check"></i> Delivered</span></div>
+        </div>
+        <div class="pd-body">
+          <div class="pd-industry">Manufacturing</div>
+          <h3>ManuOps — Factory Intelligence ERP</h3>
+          <p class="pd-desc">Custom IoT-integrated manufacturing ERP replacing legacy SAP implementation. Real-time machine monitoring, predictive maintenance, and production optimisation.</p>
+          <div class="pd-meta">
+            <div class="pd-meta-item"><label>Challenge</label><p>Unplanned machine downtime costing $80K/day with zero predictive capability in existing system</p></div>
+            <div class="pd-meta-item"><label>Solution</label><p>IoT sensors + ML predictive maintenance with live production dashboard and automatic work orders</p></div>
+          </div>
+          <div class="pd-result">
+            <strong><i class="fas fa-chart-line"></i> Results Achieved</strong>
+            <p>73% reduction in unplanned downtime, $2.1M annual savings, 18% OEE improvement</p>
+          </div>
+          <div class="pd-tech"><span class="tag">Python</span><span class="tag">React</span><span class="tag">TimescaleDB</span><span class="tag">AWS IoT</span><span class="tag">MQTT</span></div>
+        </div>
+      </div>
+
+      <!-- Travel -->
+      <div class="portfolio-detail" data-category="ai" data-reveal data-delay="300">
+        <div class="pd-cover" style="background:linear-gradient(135deg,#0284C7,#6D28D9);">
+          <i class="fas fa-plane"></i>
+          <div class="pd-badge"><span class="chip chip-success"><i class="fas fa-check"></i> Delivered</span></div>
+        </div>
+        <div class="pd-body">
+          <div class="pd-industry">Travel & Hospitality</div>
+          <h3>TravelAI — Smart Itinerary Builder</h3>
+          <p class="pd-desc">AI-powered travel planning SaaS that generates personalised multi-city itineraries in seconds, integrating with 200+ booking APIs for seamless end-to-end booking.</p>
+          <div class="pd-meta">
+            <div class="pd-meta-item"><label>Challenge</label><p>Planning complex international trips manually taking 8+ hours of research per trip</p></div>
+            <div class="pd-meta-item"><label>Solution</label><p>GPT-4 itinerary generation with preference learning, real-time pricing APIs, and one-click booking</p></div>
+          </div>
+          <div class="pd-result">
+            <strong><i class="fas fa-chart-line"></i> Results Achieved</strong>
+            <p>Planning time reduced from 8 hours to 5 minutes, $0 to $800K ARR in 9 months, 45K users</p>
+          </div>
+          <div class="pd-tech"><span class="tag">Next.js</span><span class="tag">OpenAI</span><span class="tag">LangChain</span><span class="tag">Stripe</span><span class="tag">Redis</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-box" data-reveal="scale">
+      <h2>Let's Make Your Project Our Next Success Story</h2>
+      <p>Join 480+ companies that have transformed their businesses with dataXphere. Your case study could be next.</p>
+      <div class="cta-btns">
+        <a href="contact.html" class="btn-white"><i class="fas fa-rocket"></i> Start Your Project</a>
+        <a href="services.html" class="btn-outline-white"><i class="fas fa-cogs"></i> Explore Services</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="../index.html" class="footer-logo">data<span class="text-gradient">X</span>phere</a>
+        <p>720+ projects. 9 industries. Countless transformations.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="footer-links-col">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="process.html">Our Process</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="services.html">Custom Software</a></li>
+          <li><a href="services.html">Web Development</a></li>
+          <li><a href="services.html">Mobile Apps</a></li>
+          <li><a href="services.html">AI & ML</a></li>
+          <li><a href="services.html">Cloud Solutions</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="technologies.html">Technologies</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+      <div class="footer-newsletter">
+        <h5>Stay Updated</h5>
+        <p>Get the latest insights on AI and software engineering.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter your email">
+          <button type="submit">Subscribe</button>
+        </form>
+        <div class="footer-contact-info">
+          <p><i class="fas fa-envelope"></i> shivam@dataxphere.in</p>
+          <p><i class="fas fa-phone"></i> +91 7007320632</p>
+          <p><i class="fas fa-map-marker-alt"></i> Bangalore, India</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 dataXphere. All Rights Reserved.</p>
+      <p>Built with passion for innovation.</p>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
