@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="dataXphere Working Process — Our proven 7-step methodology from discovery to ongoing support that ensures every project is delivered on time and on budget.">
+  <title>Our Process — dataXphere</title>
+  <link rel="icon" href="../assets/images/image.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    .process-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 40px;
+      display: flex; gap: 32px; align-items: flex-start;
+      transition: var(--transition); margin-bottom: 24px;
+    }
+    .process-card:hover { border-color: rgba(79,70,229,0.4); box-shadow: var(--shadow-glow), var(--shadow-md); }
+    .process-card:nth-child(even) { flex-direction: row-reverse; }
+    .pc-step-num {
+      min-width: 80px; height: 80px; border-radius: var(--radius-lg);
+      background: var(--gradient-primary); display: flex; align-items: center; justify-content: center;
+      flex-direction: column; text-align: center; flex-shrink: 0;
+    }
+    .pc-step-num .step-label { font-size: 0.6rem; font-weight: 700; color: rgba(255,255,255,0.7); text-transform: uppercase; letter-spacing: 0.1em; }
+    .pc-step-num .step-n { font-family: 'Space Grotesk', sans-serif; font-size: 2rem; font-weight: 800; color: #fff; line-height: 1; }
+    .pc-content { flex: 1; }
+    .pc-content h3 { font-size: 1.3rem; margin-bottom: 12px; }
+    .pc-content p { font-size: 0.9rem; color: var(--text-muted); line-height: 1.8; margin-bottom: 20px; }
+    .pc-deliverables { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pc-deliverables span {
+      background: rgba(79,70,229,0.08); border: 1px solid rgba(79,70,229,0.2);
+      color: var(--primary-light); border-radius: var(--radius-full);
+      padding: 4px 14px; font-size: 0.78rem; font-weight: 600;
+    }
+    .pc-duration { font-size: 0.78rem; color: var(--accent); font-weight: 600; display: flex; align-items: center; gap: 6px; margin-bottom: 8px; }
+    @media (max-width: 768px) {
+      .process-card, .process-card:nth-child(even) { flex-direction: column; }
+      .pc-step-num { min-width: 60px; height: 60px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="page-loader" id="pageLoader"><span class="loader-logo">dataXphere</span></div>
+
+<nav class="nav" id="mainNav">
+  <div class="nav-container">
+    <a href="../index.html" class="nav-logo">data<span class="text-gradient">X</span>phere</a>
+    <div class="nav-menu" id="navMenu">
+      <a href="../index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="services.html" class="nav-link">Services</a>
+      <a href="technologies.html" class="nav-link">Technologies</a>
+      <a href="portfolio.html" class="nav-link">Portfolio</a>
+      <a href="process.html" class="nav-link">Process</a>
+      <a href="blog.html" class="nav-link">Blog</a>
+      <a href="careers.html" class="nav-link">Careers</a>
+      <a href="contact.html" class="nav-link nav-cta">Contact Us</a>
+    </div>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" title="Toggle theme"><i class="fas fa-moon" id="themeIcon"></i></button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<!-- Page Hero -->
+<section class="page-hero">
+  <div class="page-hero-content container">
+    <div class="section-label" data-reveal><i class="fas fa-sitemap"></i> How We Work</div>
+    <h1 data-reveal data-delay="100">Our <span class="text-gradient">7-Step Process</span></h1>
+    <p data-reveal data-delay="200">A refined methodology built on 8 years and 720+ projects that consistently delivers outstanding results, on time and on budget.</p>
+    <div class="breadcrumb-nav" data-reveal data-delay="300">
+      <a href="../index.html">Home</a><span class="sep">/</span><span>Our Process</span>
+    </div>
+  </div>
+</section>
+
+<!-- Why Process Matters -->
+<section class="section bg-alt">
+  <div class="container">
+    <div class="grid grid-2 gap-40" style="align-items:center;">
+      <div data-reveal="left">
+        <div class="section-label"><i class="fas fa-shield-alt"></i> Why Process Matters</div>
+        <h2 class="section-title">Structure is What Turns <span class="text-gradient">Ideas into Products</span></h2>
+        <p style="color:var(--text-muted);line-height:1.9;margin-bottom:20px;">
+          Most software projects fail not because of bad code, but because of poor planning, misaligned expectations, and lack of communication. Our process is specifically designed to eliminate these failure modes.
+        </p>
+        <p style="color:var(--text-muted);line-height:1.9;">
+          Every phase is intentional. Every milestone is measurable. And every decision is documented and agreed upon before we move forward — eliminating surprises and protecting your investment.
+        </p>
+      </div>
+      <div data-reveal="right">
+        <div class="grid grid-2 gap-16">
+          <div class="card" style="text-align:center;padding:24px;">
+            <div style="font-size:2rem;margin-bottom:8px;">96%</div>
+            <p style="font-size:0.82rem;color:var(--text-muted);">Projects delivered on schedule</p>
+          </div>
+          <div class="card" style="text-align:center;padding:24px;">
+            <div style="font-size:2rem;margin-bottom:8px;">98%</div>
+            <p style="font-size:0.82rem;color:var(--text-muted);">Client satisfaction rating</p>
+          </div>
+          <div class="card" style="text-align:center;padding:24px;">
+            <div style="font-size:2rem;margin-bottom:8px;">78%</div>
+            <p style="font-size:0.82rem;color:var(--text-muted);">Clients return for next project</p>
+          </div>
+          <div class="card" style="text-align:center;padding:24px;">
+            <div style="font-size:2rem;margin-bottom:8px;">100%</div>
+            <p style="font-size:0.82rem;color:var(--text-muted);">Transparent communication</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- The 7 Steps -->
+<section class="section">
+  <div class="container">
+    <div class="section-header center" data-reveal>
+      <div class="section-label"><i class="fas fa-list-ol"></i> The Process</div>
+      <h2 class="section-title">Every Great Product Starts <span class="text-gradient">Here</span></h2>
+      <p class="section-subtitle">Our seven-phase approach balances speed with thoroughness, ensuring nothing is left to chance.</p>
+    </div>
+
+    <div data-reveal>
+      <div class="process-card">
+        <div class="pc-step-num"><div class="step-label">Step</div><div class="step-n">01</div></div>
+        <div class="pc-content">
+          <div class="pc-duration"><i class="fas fa-clock"></i> Week 1–2</div>
+          <h3>Discovery & Strategy</h3>
+          <p>We begin every engagement with a deep-dive discovery session. Our product strategists and senior architects work directly with your leadership team to fully understand your business goals, technical constraints, user needs, and competitive landscape. We challenge assumptions, identify unknowns, and build consensus on what success looks like.</p>
+          <p>This phase is not just requirements gathering — it's strategic alignment. We ensure we're solving the right problem before writing a single line of code.</p>
+          <div class="pc-deliverables">
+            <span>Project Brief</span><span>Technical Assessment</span><span>Risk Register</span><span>Success Metrics</span><span>Initial Roadmap</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="process-card">
+        <div class="pc-step-num"><div class="step-label">Step</div><div class="step-n">02</div></div>
+        <div class="pc-content">
+          <div class="pc-duration"><i class="fas fa-clock"></i> Week 2–3</div>
+          <h3>Planning & Architecture</h3>
+          <p>With a clear strategy agreed, our architects design the technical foundation. We document the full system architecture, select the technology stack, define API contracts, plan data models, and create the infrastructure blueprint. Every architectural decision is documented with rationale and trade-off analysis.</p>
+          <p>We also create a detailed project plan with realistic timelines, resource allocation, sprint structure, and identified dependencies.</p>
+          <div class="pc-deliverables">
+            <span>System Architecture</span><span>Tech Stack Selection</span><span>Data Models</span><span>API Contracts</span><span>Sprint Plan</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="process-card">
+        <div class="pc-step-num"><div class="step-label">Step</div><div class="step-n">03</div></div>
+        <div class="pc-content">
+          <div class="pc-duration"><i class="fas fa-clock"></i> Week 3–5</div>
+          <h3>UI/UX Design</h3>
+          <p>Our design team translates requirements into intuitive, beautiful user experiences. We start with low-fidelity wireframes to validate flows, then progress to high-fidelity designs and interactive prototypes. Every design decision is rooted in user research and validated through usability testing.</p>
+          <p>We create a comprehensive design system ensuring visual consistency across the entire product, making future updates fast and effortless.</p>
+          <div class="pc-deliverables">
+            <span>User Flows</span><span>Wireframes</span><span>Hi-Fi Mockups</span><span>Design System</span><span>Interactive Prototype</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="process-card">
+        <div class="pc-step-num"><div class="step-label">Step</div><div class="step-n">04</div></div>
+        <div class="pc-content">
+          <div class="pc-duration"><i class="fas fa-clock"></i> Ongoing (2-week sprints)</div>
+          <h3>Agile Development</h3>
+          <p>Development happens in two-week sprints with a sprint demo at the end of each cycle. You see working software every two weeks, not just reports. Our engineers follow strict code quality standards: code reviews, comprehensive unit tests, integration tests, and continuous integration from day one.</p>
+          <p>You have a dedicated project manager and direct access to engineers via Slack, with a live staging environment so you can test features as they're built.</p>
+          <div class="pc-deliverables">
+            <span>Working Software (every 2 weeks)</span><span>Automated Tests</span><span>Code Documentation</span><span>Sprint Reports</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="process-card">
+        <div class="pc-step-num"><div class="step-label">Step</div><div class="step-n">05</div></div>
+        <div class="pc-content">
+          <div class="pc-duration"><i class="fas fa-clock"></i> Final Sprint</div>
+          <h3>Testing & Quality Assurance</h3>
+          <p>Before any production release, every feature goes through rigorous QA. Our testing engineers execute functional testing, regression testing, performance load testing, security penetration testing, and cross-browser/cross-device compatibility testing. We document every test case and ensure 100% critical path coverage.</p>
+          <p>We only sign off when the product meets every quality gate we defined at the start — performance benchmarks, security requirements, and functional correctness.</p>
+          <div class="pc-deliverables">
+            <span>Test Reports</span><span>Performance Benchmarks</span><span>Security Audit</span><span>Bug-Free Certification</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="process-card">
+        <div class="pc-step-num"><div class="step-label">Step</div><div class="step-n">06</div></div>
+        <div class="pc-content">
+          <div class="pc-duration"><i class="fas fa-clock"></i> Launch Week</div>
+          <h3>Deployment & Launch</h3>
+          <p>We use fully automated CI/CD pipelines for zero-downtime deployments. Infrastructure is provisioned as code (Terraform) ensuring repeatability and disaster recovery. We implement comprehensive monitoring — application performance monitoring, error tracking, uptime checks, and alerting from minute one.</p>
+          <p>We handle DNS migration, SSL configuration, CDN setup, and database migration with meticulous rollback plans for every step. Launch day is carefully orchestrated, not chaotic.</p>
+          <div class="pc-deliverables">
+            <span>CI/CD Pipeline</span><span>Infrastructure as Code</span><span>Monitoring Setup</span><span>Runbook</span><span>Rollback Plan</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="process-card">
+        <div class="pc-step-num"><div class="step-label">Step</div><div class="step-n">07</div></div>
+        <div class="pc-content">
+          <div class="pc-duration"><i class="fas fa-clock"></i> Ongoing</div>
+          <h3>Ongoing Support & Evolution</h3>
+          <p>Our relationship doesn't end at launch — it deepens. We offer tiered maintenance plans covering 24/7 monitoring, incident response, security patching, performance optimisation, and feature development. Your dedicated support engineer knows your codebase inside out.</p>
+          <p>We also conduct quarterly technology reviews to ensure your stack remains current and your architecture can accommodate your growth plans. Most clients are with us for 3+ years post-launch.</p>
+          <div class="pc-deliverables">
+            <span>SLA Agreement</span><span>24/7 Monitoring</span><span>Monthly Reports</span><span>Quarterly Reviews</span><span>Feature Roadmap</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Engagement Models -->
+<section class="section bg-alt">
+  <div class="container">
+    <div class="section-header center" data-reveal>
+      <div class="section-label"><i class="fas fa-handshake"></i> Engagement Models</div>
+      <h2 class="section-title">Choose How You <span class="text-gradient">Work With Us</span></h2>
+      <p class="section-subtitle">Flexible engagement structures to match your project type, timeline, and budget.</p>
+    </div>
+    <div class="grid grid-3 gap-24">
+      <div class="card" data-reveal data-delay="100" style="text-align:center;padding:40px;">
+        <div class="card-icon" style="margin:0 auto 20px;"><i class="fas fa-bullseye"></i></div>
+        <h3>Fixed Price Project</h3>
+        <p style="margin-bottom:24px;">Ideal for well-defined projects with clear scope. Fixed budget, fixed timeline, no surprises.</p>
+        <ul style="text-align:left;margin-bottom:24px;">
+          <li style="font-size:0.82rem;color:var(--text-muted);padding:6px 0;border-bottom:1px solid var(--border);display:flex;gap:8px;align-items:center;"><i class="fas fa-check" style="color:var(--success);"></i>Detailed scope document</li>
+          <li style="font-size:0.82rem;color:var(--text-muted);padding:6px 0;border-bottom:1px solid var(--border);display:flex;gap:8px;align-items:center;"><i class="fas fa-check" style="color:var(--success);"></i>Milestone-based payments</li>
+          <li style="font-size:0.82rem;color:var(--text-muted);padding:6px 0;display:flex;gap:8px;align-items:center;"><i class="fas fa-check" style="color:var(--success);"></i>Zero budget overruns</li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center;">Get a Fixed Quote</a>
+      </div>
+      <div class="card" data-reveal data-delay="200" style="text-align:center;padding:40px;border-color:rgba(79,70,229,0.4);box-shadow:var(--shadow-glow);">
+        <div class="section-label" style="margin-bottom:16px;"><i class="fas fa-star"></i> Most Popular</div>
+        <div class="card-icon" style="margin:0 auto 20px;background:var(--gradient-primary);color:#fff;"><i class="fas fa-sync"></i></div>
+        <h3>Dedicated Team</h3>
+        <p style="margin-bottom:24px;">A full-time team that works exclusively on your product. Best for ongoing development and long-term engagement.</p>
+        <ul style="text-align:left;margin-bottom:24px;">
+          <li style="font-size:0.82rem;color:var(--text-muted);padding:6px 0;border-bottom:1px solid var(--border);display:flex;gap:8px;align-items:center;"><i class="fas fa-check" style="color:var(--success);"></i>Full-time engineers on your stack</li>
+          <li style="font-size:0.82rem;color:var(--text-muted);padding:6px 0;border-bottom:1px solid var(--border);display:flex;gap:8px;align-items:center;"><i class="fas fa-check" style="color:var(--success);"></i>Monthly billing, scale anytime</li>
+          <li style="font-size:0.82rem;color:var(--text-muted);padding:6px 0;display:flex;gap:8px;align-items:center;"><i class="fas fa-check" style="color:var(--success);"></i>Maximum flexibility on scope</li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center;">Build Your Team</a>
+      </div>
+      <div class="card" data-reveal data-delay="300" style="text-align:center;padding:40px;">
+        <div class="card-icon" style="margin:0 auto 20px;background:rgba(34,211,238,0.12);color:var(--accent);"><i class="fas fa-user-plus"></i></div>
+        <h3>Staff Augmentation</h3>
+        <p style="margin-bottom:24px;">Add pre-vetted senior engineers directly into your existing team and processes. Fills specific skill gaps immediately.</p>
+        <ul style="text-align:left;margin-bottom:24px;">
+          <li style="font-size:0.82rem;color:var(--text-muted);padding:6px 0;border-bottom:1px solid var(--border);display:flex;gap:8px;align-items:center;"><i class="fas fa-check" style="color:var(--success);"></i>Senior engineers only</li>
+          <li style="font-size:0.82rem;color:var(--text-muted);padding:6px 0;border-bottom:1px solid var(--border);display:flex;gap:8px;align-items:center;"><i class="fas fa-check" style="color:var(--success);"></i>2-week onboarding SLA</li>
+          <li style="font-size:0.82rem;color:var(--text-muted);padding:6px 0;display:flex;gap:8px;align-items:center;"><i class="fas fa-check" style="color:var(--success);"></i>Full IP ownership retained</li>
+        </ul>
+        <a href="contact.html" class="btn btn-outline" style="width:100%;justify-content:center;">Augment Your Team</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-box" data-reveal="scale">
+      <h2>Ready to Start the Discovery Phase?</h2>
+      <p>Book a free 60-minute strategy call with our senior architects. No obligation, just genuine insight into how we can help.</p>
+      <div class="cta-btns">
+        <a href="contact.html" class="btn-white"><i class="fas fa-calendar-check"></i> Book Strategy Call</a>
+        <a href="portfolio.html" class="btn-outline-white"><i class="fas fa-briefcase"></i> View Our Work</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="../index.html" class="footer-logo">data<span class="text-gradient">X</span>phere</a>
+        <p>A proven 7-step process. 720+ successful deliveries. Your success is our track record.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="footer-links-col">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="process.html">Our Process</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="services.html">Custom Software</a></li>
+          <li><a href="services.html">Web Development</a></li>
+          <li><a href="services.html">Mobile Apps</a></li>
+          <li><a href="services.html">AI & ML</a></li>
+          <li><a href="services.html">Cloud Solutions</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="technologies.html">Technologies</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+      <div class="footer-newsletter">
+        <h5>Stay Updated</h5>
+        <p>Get the latest insights on AI and software engineering.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter your email">
+          <button type="submit">Subscribe</button>
+        </form>
+        <div class="footer-contact-info">
+          <p><i class="fas fa-envelope"></i> shivam@dataxphere.in</p>
+          <p><i class="fas fa-phone"></i> +91 7007320632</p>
+          <p><i class="fas fa-map-marker-alt"></i> Bangalore, India</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 dataXphere. All Rights Reserved.</p>
+      <p>Built with passion for innovation.</p>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="dataXphere Blog — Insights on AI, software engineering, cloud architecture, DevOps, startups, and technology trends from our engineering team.">
+  <title>Blog — dataXphere</title>
+  <link rel="icon" href="../assets/images/image.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    .featured-post {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-xl); overflow: hidden;
+      display: grid; grid-template-columns: 1fr 1.2fr;
+      transition: var(--transition); margin-bottom: 60px;
+    }
+    .featured-post:hover { border-color: var(--border-2); box-shadow: var(--shadow-lg); }
+    .fp-image { background: var(--gradient-primary); display: flex; align-items: center; justify-content: center; min-height: 340px; }
+    .fp-image i { font-size: 6rem; color: rgba(255,255,255,0.2); }
+    .fp-body { padding: 48px; display: flex; flex-direction: column; justify-content: center; }
+    .fp-category { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 12px; }
+    .fp-body h2 { font-size: 1.6rem; margin-bottom: 16px; line-height: 1.3; }
+    .fp-body p { font-size: 0.9rem; color: var(--text-muted); line-height: 1.8; margin-bottom: 24px; }
+    .fp-meta { display: flex; align-items: center; gap: 16px; font-size: 0.78rem; color: var(--text-muted); margin-bottom: 24px; }
+    .fp-meta i { margin-right: 4px; }
+    .fp-author { display: flex; align-items: center; gap: 10px; }
+    .fp-author-av { width: 36px; height: 36px; border-radius: 50%; background: var(--gradient-primary); display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 700; font-size: 0.8rem; }
+    .fp-author-name { font-size: 0.82rem; font-weight: 600; }
+    .fp-author-role { font-size: 0.72rem; color: var(--text-muted); }
+    @media (max-width: 768px) {
+      .featured-post { grid-template-columns: 1fr; }
+      .fp-image { min-height: 200px; }
+      .fp-body { padding: 28px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="page-loader" id="pageLoader"><span class="loader-logo">dataXphere</span></div>
+
+<nav class="nav" id="mainNav">
+  <div class="nav-container">
+    <a href="../index.html" class="nav-logo">data<span class="text-gradient">X</span>phere</a>
+    <div class="nav-menu" id="navMenu">
+      <a href="../index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="services.html" class="nav-link">Services</a>
+      <a href="technologies.html" class="nav-link">Technologies</a>
+      <a href="portfolio.html" class="nav-link">Portfolio</a>
+      <a href="process.html" class="nav-link">Process</a>
+      <a href="blog.html" class="nav-link">Blog</a>
+      <a href="careers.html" class="nav-link">Careers</a>
+      <a href="contact.html" class="nav-link nav-cta">Contact Us</a>
+    </div>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" title="Toggle theme"><i class="fas fa-moon" id="themeIcon"></i></button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<!-- Page Hero -->
+<section class="page-hero">
+  <div class="page-hero-content container">
+    <div class="section-label" data-reveal><i class="fas fa-newspaper"></i> Insights & Ideas</div>
+    <h1 data-reveal data-delay="100">The <span class="text-gradient">dataXphere Blog</span></h1>
+    <p data-reveal data-delay="200">Deep dives into AI, software architecture, engineering best practices, and technology trends — written by our engineers, for builders.</p>
+    <div class="breadcrumb-nav" data-reveal data-delay="300">
+      <a href="../index.html">Home</a><span class="sep">/</span><span>Blog</span>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+
+    <!-- Featured Post -->
+    <div class="featured-post" data-reveal>
+      <div class="fp-image"><i class="fas fa-brain"></i></div>
+      <div class="fp-body">
+        <div class="fp-category"><i class="fas fa-tag"></i> Artificial Intelligence</div>
+        <h2>Building Production RAG Systems That Actually Work: A Complete Engineering Guide</h2>
+        <p>Retrieval-Augmented Generation sounds simple until you try to build it at scale. After deploying RAG in 15+ enterprise products, here's what we've learned about chunking strategies, embedding models, retrieval quality, and the production pitfalls that will cost you months if you don't know about them.</p>
+        <div class="fp-meta">
+          <span><i class="fas fa-calendar-alt"></i> January 28, 2024</span>
+          <span><i class="fas fa-clock"></i> 18 min read</span>
+          <span><i class="fas fa-eye"></i> 24.3k views</span>
+        </div>
+        <div class="flex flex-between flex-wrap gap-16">
+          <div class="fp-author">
+            <div class="fp-author-av">AY</div>
+            <div><div class="fp-author-name">Ankit Yadav</div><div class="fp-author-role">CTO, dataXphere</div></div>
+          </div>
+          <a href="#" class="btn btn-primary btn-sm">Read Article <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Category Filters -->
+    <div class="filter-tabs" data-reveal>
+      <button class="filter-tab active" data-filter="all">All Articles</button>
+      <button class="filter-tab" data-filter="ai">AI & ML</button>
+      <button class="filter-tab" data-filter="web">Web Development</button>
+      <button class="filter-tab" data-filter="cloud">Cloud & DevOps</button>
+      <button class="filter-tab" data-filter="architecture">Architecture</button>
+      <button class="filter-tab" data-filter="startup">Startups</button>
+    </div>
+
+    <!-- Blog Grid -->
+    <div class="grid grid-3 gap-24" id="blogGrid">
+
+      <div class="blog-card" data-reveal data-delay="100">
+        <div class="bc-image" style="background:linear-gradient(135deg,#4F46E5,#7C3AED);"><i class="fas fa-robot"></i></div>
+        <div class="bc-body">
+          <div class="bc-category">Artificial Intelligence</div>
+          <h3>GPT-4 vs Claude 3 vs Gemini: Which LLM Should You Build With in 2024?</h3>
+          <p>A rigorous, benchmark-driven comparison of the three leading LLMs across latency, accuracy, reasoning, cost, and context window — with real production data from our client deployments.</p>
+          <div class="bc-meta">
+            <span><i class="fas fa-user"></i> Ankit Yadav</span>
+            <span><i class="fas fa-clock"></i> 12 min</span>
+            <span><i class="fas fa-calendar-alt"></i> Jan 15, 2024</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="blog-card" data-reveal data-delay="200">
+        <div class="bc-image" style="background:linear-gradient(135deg,#0891B2,#4F46E5);"><i class="fas fa-server"></i></div>
+        <div class="bc-body">
+          <div class="bc-category">Architecture</div>
+          <h3>Microservices vs Monolith: When to Choose What (And When to Migrate)</h3>
+          <p>The microservices vs monolith debate rages on. We've built both and migrated between them. Here's our honest, opinionated guide based on real production experience.</p>
+          <div class="bc-meta">
+            <span><i class="fas fa-user"></i> Ahmad Zakwan</span>
+            <span><i class="fas fa-clock"></i> 15 min</span>
+            <span><i class="fas fa-calendar-alt"></i> Jan 8, 2024</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="blog-card" data-reveal data-delay="300">
+        <div class="bc-image" style="background:linear-gradient(135deg,#059669,#0891B2);"><i class="fas fa-cloud"></i></div>
+        <div class="bc-body">
+          <div class="bc-category">Cloud & DevOps</div>
+          <h3>Cutting AWS Costs by 40%: The Optimisation Playbook We Use for Every Client</h3>
+          <p>Most teams are overpaying for AWS by 30–50%. This is the systematic checklist our DevOps team runs through when taking over a client's infrastructure — usually saving them tens of thousands per month.</p>
+          <div class="bc-meta">
+            <span><i class="fas fa-user"></i> Shubham Vishwakarma</span>
+            <span><i class="fas fa-clock"></i> 10 min</span>
+            <span><i class="fas fa-calendar-alt"></i> Dec 28, 2023</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="blog-card" data-reveal data-delay="100">
+        <div class="bc-image" style="background:linear-gradient(135deg,#DC2626,#EA580C);"><i class="fas fa-code"></i></div>
+        <div class="bc-body">
+          <div class="bc-category">Web Development</div>
+          <h3>Next.js App Router vs Pages Router: Everything You Need to Know for 2024</h3>
+          <p>The App Router has been stable for a while, but should you migrate? We've built 40+ Next.js projects and have strong opinions about when to use each approach — and the gotchas you'll hit.</p>
+          <div class="bc-meta">
+            <span><i class="fas fa-user"></i> Ahmad Zakwan</span>
+            <span><i class="fas fa-clock"></i> 14 min</span>
+            <span><i class="fas fa-calendar-alt"></i> Dec 15, 2023</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="blog-card" data-reveal data-delay="200">
+        <div class="bc-image" style="background:linear-gradient(135deg,#7C3AED,#DB2777);"><i class="fas fa-chart-line"></i></div>
+        <div class="bc-body">
+          <div class="bc-category">Startups</div>
+          <h3>From Idea to $1M ARR: The Technical Decisions That Make or Break Early-Stage SaaS</h3>
+          <p>After building 50+ SaaS products, we've identified the architectural and technical decisions in the first 6 months that will either limit your growth or set you up for scale. Most founders get these wrong.</p>
+          <div class="bc-meta">
+            <span><i class="fas fa-user"></i> Shivam Singh</span>
+            <span><i class="fas fa-clock"></i> 20 min</span>
+            <span><i class="fas fa-calendar-alt"></i> Dec 5, 2023</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="blog-card" data-reveal data-delay="300">
+        <div class="bc-image" style="background:linear-gradient(135deg,#0F766E,#4F46E5);"><i class="fas fa-database"></i></div>
+        <div class="bc-body">
+          <div class="bc-category">Architecture</div>
+          <h3>PostgreSQL Performance Tuning: 10 Changes That Made Our Queries 100x Faster</h3>
+          <p>Slow queries at scale are a silent killer. These are the exact indexing strategies, configuration changes, and query rewrites we applied to a client's database — cutting average query time from 400ms to 4ms.</p>
+          <div class="bc-meta">
+            <span><i class="fas fa-user"></i> Shubham Vishwakarma</span>
+            <span><i class="fas fa-clock"></i> 16 min</span>
+            <span><i class="fas fa-calendar-alt"></i> Nov 20, 2023</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="blog-card" data-reveal data-delay="100">
+        <div class="bc-image" style="background:linear-gradient(135deg,#1D4ED8,#7C3AED);"><i class="fas fa-shield-alt"></i></div>
+        <div class="bc-body">
+          <div class="bc-category">Cloud & DevOps</div>
+          <h3>Kubernetes Security Hardening: The Checklist We Use Before Every Production Deployment</h3>
+          <p>A default Kubernetes cluster has dozens of security misconfigurations that could expose your entire infrastructure. Here's the 40-point hardening checklist our security team developed over 5 years.</p>
+          <div class="bc-meta">
+            <span><i class="fas fa-user"></i> Ankit Yadav</span>
+            <span><i class="fas fa-clock"></i> 22 min</span>
+            <span><i class="fas fa-calendar-alt"></i> Nov 8, 2023</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="blog-card" data-reveal data-delay="200">
+        <div class="bc-image" style="background:linear-gradient(135deg,#065F46,#0891B2);"><i class="fas fa-mobile-alt"></i></div>
+        <div class="bc-body">
+          <div class="bc-category">Web Development</div>
+          <h3>Flutter 3.16 is Production-Ready: Why We're Now Recommending It Over React Native</h3>
+          <p>After 3 years of building apps in both Flutter and React Native for clients, we've made a decisive shift in our recommendations. Here's the data that changed our minds.</p>
+          <div class="bc-meta">
+            <span><i class="fas fa-user"></i> Ahmad Zakwan</span>
+            <span><i class="fas fa-clock"></i> 11 min</span>
+            <span><i class="fas fa-calendar-alt"></i> Oct 25, 2023</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="blog-card" data-reveal data-delay="300">
+        <div class="bc-image" style="background:linear-gradient(135deg,#92400E,#DC2626);"><i class="fas fa-lightbulb"></i></div>
+        <div class="bc-body">
+          <div class="bc-category">Artificial Intelligence</div>
+          <h3>The Agentic AI Revolution: Building Multi-Agent Systems That Actually Deliver Value</h3>
+          <p>AI agents are moving from demo to production. We've built 8 multi-agent systems across different industries. Here's what actually works, what fails spectacularly, and how to design robust agentic workflows.</p>
+          <div class="bc-meta">
+            <span><i class="fas fa-user"></i> Ankit Yadav</span>
+            <span><i class="fas fa-clock"></i> 25 min</span>
+            <span><i class="fas fa-calendar-alt"></i> Oct 10, 2023</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Load More -->
+    <div class="text-center mt-40" data-reveal>
+      <a href="#" class="btn btn-outline btn-lg">Load More Articles <i class="fas fa-arrow-down"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- Newsletter CTA -->
+<section class="section bg-alt">
+  <div class="container" style="max-width:600px;text-align:center;">
+    <div data-reveal>
+      <div class="section-label" style="justify-content:center;"><i class="fas fa-envelope"></i> Newsletter</div>
+      <h2 class="section-title">Engineering Insights, <span class="text-gradient">Every 2 Weeks</span></h2>
+      <p style="color:var(--text-muted);margin-bottom:32px;">No spam. No fluff. Just deep technical content from engineers who build real products. 12,000+ subscribers.</p>
+      <form class="newsletter-form" style="max-width:450px;margin:0 auto;">
+        <input type="email" placeholder="Enter your email address">
+        <button type="submit">Subscribe Free</button>
+      </form>
+      <p style="font-size:0.75rem;color:var(--text-muted);margin-top:12px;">Unsubscribe anytime. Your data stays private.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="../index.html" class="footer-logo">data<span class="text-gradient">X</span>phere</a>
+        <p>Engineering insights written by engineers who've shipped to production.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="footer-links-col">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="process.html">Our Process</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="services.html">Custom Software</a></li>
+          <li><a href="services.html">Web Development</a></li>
+          <li><a href="services.html">Mobile Apps</a></li>
+          <li><a href="services.html">AI & ML</a></li>
+          <li><a href="services.html">Cloud Solutions</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="technologies.html">Technologies</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+      <div class="footer-newsletter">
+        <h5>Stay Updated</h5>
+        <p>Get the latest insights on AI and software engineering.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter your email">
+          <button type="submit">Subscribe</button>
+        </form>
+        <div class="footer-contact-info">
+          <p><i class="fas fa-envelope"></i> blog@dataxphere.in</p>
+          <p><i class="fas fa-phone"></i> +91 7007320632</p>
+          <p><i class="fas fa-map-marker-alt"></i> Bangalore, India</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 dataXphere. All Rights Reserved.</p>
+      <p>Built with passion for innovation.</p>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
