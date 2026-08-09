@@ -12,28 +12,19 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v5
 
-      - name: Use Node 24
-        uses: actions/setup-node@v5
-        with:
-          node-version: "24"
-          cache: "npm"
-
-      # Build with npm. Adjust if your build command differs.
-      - name: Install deps
-        run: npm ci
-
-      - name: Build
-        run: npm run build
-
-      # Pick the folder that contains the built static files.
-      # Common are: 'dist' (Vite) or 'build' (CRA). Change if needed.
-      - name: Prepare artifacts
+      - name: Prepare static website bundle
         run: |
-          OUTDIR="dist"
-          if [ -d "build" ]; then OUTDIR="build"; fi
-          echo "Using output dir: $OUTDIR"
           mkdir -p deploy_bundle
-          rsync -a --delete "$OUTDIR"/ ./deploy_bundle/
+          cp -f index.html deploy_bundle/
+
+          # Copy site folders used by index.html and internal pages.
+          for d in assets pages backend vendor; do
+            if [ -d "$d" ]; then
+              rsync -a --delete "$d"/ "deploy_bundle/$d/"
+            else
+              echo "Warning: folder '$d' not found in repo."
+            fi
+          done
 
       # Upload to /tmp/app_upload on the server
       - name: Copy files to server (/tmp/app_upload)
